@@ -1,5 +1,188 @@
 [
   {
+    "id": "a152288d-6fc4-4ab7-b56d-9ca4919c3cc0",
+    "timestampServer": "2026-11-28T17:50:14.077Z",
+    "ip": "186.121.20.20",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "https://drz-academy.github.io/",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-11-28T17:50:13.877Z"
+  },
+  {
+    "id": "dcda075f-727c-438d-9a00-7e9aa83b2068",
+    "timestampServer": "2026-11-28T17:50:13.803Z",
+    "ip": "186.121.20.20",
+    "country": "CO",
+    "eventType": "course_click",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "targetId": "circulo-latino",
+      "targetName": "Círculo Latino",
+      "href": "cursos/circulo-latino/",
+      "label": "Círculo Latino\n            ¡El latín no es una lengua muerta si sabes cómo leerla!\n            LatínHumanidadesCultura C"
+    },
+    "timestampClient": "2026-11-28T17:50:13.641Z"
+  },
+  {
+    "id": "f6c8f564-c7a4-4bf9-9726-d1aa3000b808",
+    "timestampServer": "2026-11-28T17:50:09.430Z",
+    "ip": "186.121.20.20",
+    "country": "CO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-11-28T17:50:08.918Z"
+  },
+  {
+    "id": "769ae968-b1d8-474a-be75-decf3e1f1f3d",
+    "timestampServer": "2026-11-28T07:32:44.814Z",
+    "ip": "45.238.185.186",
+    "country": "BR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-11-28T07:32:41.525Z"
+  },
+  {
+    "id": "b5d2e44a-6746-4d1a-99ad-45f641cab621",
+    "timestampServer": "2026-11-28T07:20:42.881Z",
+    "ip": "82.76.41.6",
+    "country": "RO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-11-28T07:20:41.609Z"
+  },
+  {
+    "id": "29c3cf37-c750-4638-b321-84573d7eac97",
+    "timestampServer": "2026-11-28T03:02:20.222Z",
+    "ip": "149.88.16.139",
+    "country": "CA",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-11-28T03:02:17.388Z"
+  },
+  {
+    "id": "5e12d0e7-5794-4f3f-86c6-3d5608a51257",
+    "timestampServer": "2026-11-28T02:46:51.386Z",
+    "ip": "194.53.69.173",
+    "country": "IN",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-11-28T02:46:48.670Z"
+  },
+  {
+    "id": "002e257f-f7d1-451e-8caf-698fd663b719",
+    "timestampServer": "2026-11-28T02:27:52.554Z",
+    "ip": "186.102.17.18",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-11-28T02:27:52.086Z"
+  },
+  {
+    "id": "32acc34a-1cb8-401d-844b-8895a72ffe23",
+    "timestampServer": "2026-11-28T01:19:31.612Z",
+    "ip": "186.29.197.242",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/python-fin-del-mundo/",
+    "url": "https://drz-academy.github.io/cursos/python-fin-del-mundo/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "courseId": "python-fin-del-mundo",
+      "courseName": "Python para el fin del mundo"
+    },
+    "timestampClient": "2026-11-28T01:19:31.425Z"
+  },
+  {
+    "id": "7da919c0-e766-4e55-92be-1cb41b023728",
+    "timestampServer": "2026-11-28T01:18:33.695Z",
+    "ip": "186.29.197.242",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-11-28T01:18:33.178Z"
+  },
+  {
+    "id": "6bebf8a9-ff7a-4acd-be6d-5d4b49ff8c0f",
+    "timestampServer": "2026-11-28T01:16:37.007Z",
+    "ip": "171.22.228.37",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-11-28T01:16:33.297Z"
+  },
+  {
     "id": "e90c5d91-ed15-4592-aef8-be102c9e9ff8",
     "timestampServer": "2026-11-27T20:14:56.365Z",
     "ip": "91.132.36.141",
