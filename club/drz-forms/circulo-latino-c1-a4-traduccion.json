@@ -10,11 +10,11 @@
   "token_docente": "armavirumquecanotroiaequiprimusaboris",
   "boton": "Grabar",
   "titulo_gracias": "¡Gracias por completar tu actividad!",
-  "mensaje_gracias": "Ya registramos tus respuestas. Conserva el enlace para volver a editarlas más tarde.",
-  "mostrar_respuestas": false,
+  "mensaje_gracias": "Ya registramos tus respuestas. Abajo puedes ver tu puntaje y la revisión (correctas en verde; incorrectas en rojo, con la clave).",
+  "mostrar_respuestas": true,
   "examen": true,
-  "muestra_puntaje": false,
-  "muestra_respuestas": false,
+  "muestra_puntaje": true,
+  "muestra_respuestas": "todas",
   "repeticiones": 0,
   "requiere_curso": false,
   "revela_certificado": false,
@@ -55,7 +55,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Pronto la oveja desagrada al campesino. Había en la casa del vecino un perro, ciertamente menor que la oveja, pero más idóneo para cuidar la casa."
         },
         {
           "id": "nasica_02",
@@ -63,7 +64,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "El cambio de la oveja no fue ni más difícil ni peor que los anteriores."
         },
         {
           "id": "nasica_03",
@@ -71,7 +73,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "El perro era un cuidandero muy diligente, pero muy comilón."
         },
         {
           "id": "nasica_04",
@@ -79,7 +82,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Por eso, Nasica devolvió el perro y obtuvo un ganso."
         },
         {
           "id": "nasica_05",
@@ -87,7 +91,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Pero el ganso con una voz muy estridente y muy canora molestaba a Nasica."
         },
         {
           "id": "nasica_06",
@@ -95,7 +100,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "De manera que devolvió el ganso al vecino y obtuvo una gallina menor pero más gorda."
         },
         {
           "id": "nasica_07",
@@ -103,7 +109,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "El cambio del ganso fue el más malo y el último de todos."
         },
         {
           "id": "nasica_08",
@@ -111,7 +118,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Porque en la próxima cena, Nasica se comió la gallina."
         },
         {
           "id": "nasica_09",
@@ -119,7 +127,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Así, se convirtió en más pobre."
         },
         {
           "id": "nasica_10",
@@ -127,7 +136,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Muchos hombres son similares a Nasica."
         },
         {
           "id": "nasica_11",
@@ -135,7 +145,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Hacen más ricos a otros y ellos mismos se vuelven muy pobres."
         }
       ]
     }

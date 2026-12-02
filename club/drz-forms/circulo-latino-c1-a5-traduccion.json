@@ -47,7 +47,7 @@
     {
       "id": "cineracula",
       "titulo": "Cineracula",
-      "explicacion": "Lee primero el **texto completo** de los dos primeros párrafos y luego traduce **frase por frase** en las casillas de abajo. Usa el [diccionario en línea](https://www.nihilscio.it/Manuali/Lingua%20latina/Verbi/Coniugazione_latino.aspx) y la [tabla de declinaciones](https://drive.google.com/file/d/1IpjJ8pjm8L0iC23gtNrxDRunArQqKglf/view?usp=classroom_web&authuser=0).\n\n*Pulchra puella omnibus mitis in remoto regno habitabat. Cum noverca crudelis et immane vivebat quapropter miserrima santiebatur. Coqua erat et tabulatum fricabat et vestes stragulosque lavabat et cineres camini escipiebat. Operta cinerum manebat quapropter Cineracula appelabatur. Noverca duas filias aeque crudeles et immanes habebat et pulchritudo et caeruleos oculos et flava coma Cineraculae invidebant.*\n\n*Dies quídam Rex edictum jussit vocans ad convivio omnes virgines regni filii sui uxorem eligendi. Noverca et suas filias exsultaverunt et confestim inceperunt ad convivium parari. Cotidie invicem capillos componebant et frustra cotidie discolores vestes induebant. Cum interea cineracula tristis erat quia unum tamtum vestem opertam cinerum habebat.*",
+      "explicacion": "Lee primero el **texto completo** de los dos primeros párrafos y luego traduce **frase por frase** en las casillas de abajo. Usa el [diccionario en línea](https://www.nihilscio.it/Manuali/Lingua%20latina/Verbi/Coniugazione_latino.aspx) y la [tabla de declinaciones](https://drive.google.com/file/d/1IpjJ8pjm8L0iC23gtNrxDRunArQqKglf/view?usp=classroom_web&authuser=0).\n\n*Pulchra puella omnibus mitis in remoto regno habitabat. Cum noverca crudelis et immane vivebat quapropter miserrima santiebatur. Coqua erat et tabulatum fricabat et vestes stragulosque lavabat et cineres camini escipiebat. Operta cinerum manebat quapropter Cineracula appellabatur. Noverca duas filias aeque crudeles et immanes habebat et pulchritudo et caeruleos oculos et flava coma Cineraculae invidebant.*\n\n*Dies quídam Rex edictum jussit vocans ad convivio omnes virgines regni filii sui uxorem eligendi. Noverca et suas filias exsultaverunt et confestim inceperunt ad convivium parari. Cotidie invicem capillos componebant et frustra cotidie discolores vestes induebant. Cum interea cineracula tristis erat quia unum tamtum vestem opertam cinerum habebat.*",
       "preguntas": [
         {
           "id": "cineracula_01",
@@ -75,7 +75,7 @@
         },
         {
           "id": "cineracula_04",
-          "enunciado": "**Frase 4**\n\n*Operta cinerum manebat quapropter Cineracula appelabatur.*",
+          "enunciado": "**Frase 4**\n\n*Operta cinerum manebat quapropter Cineracula appellabatur.*",
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
