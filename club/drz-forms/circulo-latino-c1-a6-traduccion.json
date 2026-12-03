@@ -1,0 +1,111 @@
+{
+  "id": "circulo-latino-c1-a6-traduccion",
+  "etiqueta": "Actividad de Curso",
+  "titulo": "Círculo Latino Ciclo 1\n\nActividad 6: Lectura y traducción",
+  "curso": "circulo-latino",
+  "og_imagen": "/cursos/circulo-latino/images/og-actividades.jpg",
+  "intro": "Lee los dos párrafos de *De bello Gallico* (César, libro I, 1) y **tradúcelos al español**, frase por frase.\n\nUsa el [diccionario en línea](https://www.nihilscio.it/Manuali/Lingua%20latina/Verbi/Coniugazione_latino.aspx), la [tabla de declinaciones](https://drive.google.com/file/d/1IpjJ8pjm8L0iC23gtNrxDRunArQqKglf/view?usp=classroom_web&authuser=0) y el [vocabulario de De bello Gallico](https://drive.google.com/file/d/1Kz24nkzlr9FcRsVFSN48LJBCtKknTUaS/view?usp=sharing).\n\nEscribe una traducción completa y clara de cada frase. No hace falta una versión literal palabra por palabra si el sentido en español queda natural, pero procura respetar los casos y el significado de cada forma.\n\n**Importante:** puedes dejar el formulario a medias. Pulsa *Grabar respuestas*, conserva el enlace y vuelve más tarde para continuar.",
+  "fondo": "claro",
+  "token": "seneca",
+  "token_docente": "armavirumquecanotroiaequiprimusaboris",
+  "boton": "Grabar",
+  "titulo_gracias": "¡Gracias por completar tu actividad!",
+  "mensaje_gracias": "Ya registramos tus respuestas. Conserva el enlace para volver a editarlas más tarde.",
+  "mostrar_respuestas": false,
+  "examen": true,
+  "muestra_puntaje": false,
+  "muestra_respuestas": false,
+  "repeticiones": 0,
+  "requiere_curso": false,
+  "revela_certificado": false,
+  "numerar_preguntas": false,
+  "prueba_curso_nombre": "Círculo Latino",
+  "secciones": [
+    {
+      "id": "identificacion",
+      "titulo": "Identificación",
+      "explicacion": "Usaremos estos datos solo para identificar tu actividad.",
+      "preguntas": [
+        {
+          "id": "correo",
+          "enunciado": "Correo electrónico",
+          "explicacion": "El mismo con el que te inscribiste en el curso.",
+          "tipo": "texto",
+          "obligatoria": true,
+          "puntaje": 0
+        },
+        {
+          "id": "cedula",
+          "enunciado": "Cédula",
+          "explicacion": "Número de documento, sin puntos ni espacios.",
+          "tipo": "texto",
+          "obligatoria": true,
+          "puntaje": 0
+        }
+      ]
+    },
+    {
+      "id": "bello-gallico",
+      "titulo": "De bello Gallico",
+      "explicacion": "C. Iulius Caesar, *De bello Gallico*, liber primus, 1. Lee los dos párrafos y traduce **frase por frase**. Usa el [diccionario en línea](https://www.nihilscio.it/Manuali/Lingua%20latina/Verbi/Coniugazione_latino.aspx), la [tabla de declinaciones](https://drive.google.com/file/d/1IpjJ8pjm8L0iC23gtNrxDRunArQqKglf/view?usp=classroom_web&authuser=0) y el [vocabulario de De bello Gallico](https://drive.google.com/file/d/1Kz24nkzlr9FcRsVFSN48LJBCtKknTUaS/view?usp=sharing).\n\n*Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur. Hi omnes lingua, institutis, legibus inter se differunt. Gallos ab Aquitanis Garumna flumen, a Belgis Matrona et Sequana dividit.*\n\n*Horum omnium fortissimi sunt Belgae, propterea quod a cultu atque humanitate provinciae longissime absunt, minimeque ad eos mercatores saepe commeant atque ea quae ad effeminandos animos pertinent important, proximique sunt Germanis, qui trans Rhenum incolunt, quibuscum continenter bellum gerunt.*",
+      "preguntas": [
+        {
+          "id": "gallico_01",
+          "enunciado": "**Frase 1**\n\n*Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "gallico_02",
+          "enunciado": "**Frase 2**\n\n*Hi omnes lingua, institutis, legibus inter se differunt.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "gallico_03",
+          "enunciado": "**Frase 3**\n\n*Gallos ab Aquitanis Garumna flumen, a Belgis Matrona et Sequana dividit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "gallico_04",
+          "enunciado": "**Frase 4**\n\n*Horum omnium fortissimi sunt Belgae,*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "gallico_05",
+          "enunciado": "**Frase 5**\n\n*propterea quod a cultu atque humanitate provinciae longissime absunt,*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "gallico_06",
+          "enunciado": "**Frase 6**\n\n*minimeque ad eos mercatores saepe commeant atque ea quae ad effeminandos animos pertinent important,*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "gallico_07",
+          "enunciado": "**Frase 7**\n\n*proximique sunt Germanis, qui trans Rhenum incolunt, quibuscum continenter bellum gerunt.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        }
+      ]
+    }
+  ]
+}

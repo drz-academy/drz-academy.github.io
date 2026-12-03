@@ -1,0 +1,335 @@
+{
+  "id": "circulo-latino-c1-ao1-traduccion",
+  "etiqueta": "Actividad opcional",
+  "titulo": "Círculo Latino Ciclo 1\n\nActividad opcional 1: Lectura y traducción",
+  "curso": "circulo-latino",
+  "og_imagen": "/cursos/circulo-latino/images/og-actividades.jpg",
+  "intro": "Continúa el relato *Cineracula*. Esta actividad es opcional. Lee el texto completo en el enunciado (incluye lo ya visto en la actividad 5) y **traduce al español** las frases nuevas, frase por frase.\n\nUsa el [diccionario en línea](https://www.nihilscio.it/Manuali/Lingua%20latina/Verbi/Coniugazione_latino.aspx), la [tabla de declinaciones](https://drive.google.com/file/d/1IpjJ8pjm8L0iC23gtNrxDRunArQqKglf/view?usp=classroom_web&authuser=0) y el [vocabulario de Cineracula](https://drive.google.com/file/d/1-iv-MG95h6Qm1nMp8we0k2S99PLXOFOi/view?usp=sharing).\n\nEscribe una traducción completa y clara de cada frase. No hace falta una versión literal palabra por palabra si el sentido en español queda natural, pero procura respetar los casos y el significado de cada forma.\n\n**Importante:** puedes dejar el formulario a medias. Pulsa *Grabar respuestas*, conserva el enlace y vuelve más tarde para continuar.",
+  "fondo": "claro",
+  "token": "seneca",
+  "token_docente": "armavirumquecanotroiaequiprimusaboris",
+  "boton": "Grabar",
+  "titulo_gracias": "¡Gracias por completar tu actividad!",
+  "mensaje_gracias": "Ya registramos tus respuestas. Conserva el enlace para volver a editarlas más tarde.",
+  "mostrar_respuestas": false,
+  "examen": true,
+  "muestra_puntaje": false,
+  "muestra_respuestas": false,
+  "repeticiones": 0,
+  "requiere_curso": false,
+  "revela_certificado": false,
+  "numerar_preguntas": false,
+  "prueba_curso_nombre": "Círculo Latino",
+  "secciones": [
+    {
+      "id": "identificacion",
+      "titulo": "Identificación",
+      "explicacion": "Usaremos estos datos solo para identificar tu actividad.",
+      "preguntas": [
+        {
+          "id": "correo",
+          "enunciado": "Correo electrónico",
+          "explicacion": "El mismo con el que te inscribiste en el curso.",
+          "tipo": "texto",
+          "obligatoria": true,
+          "puntaje": 0
+        },
+        {
+          "id": "cedula",
+          "enunciado": "Cédula",
+          "explicacion": "Número de documento, sin puntos ni espacios.",
+          "tipo": "texto",
+          "obligatoria": true,
+          "puntaje": 0
+        }
+      ]
+    },
+    {
+      "id": "cineracula",
+      "titulo": "Cineracula",
+      "explicacion": "Lee primero el **texto completo** y luego traduce **frase por frase** solo las casillas de abajo (continuación del relato, desde *Dies advento*). Usa el [diccionario en línea](https://www.nihilscio.it/Manuali/Lingua%20latina/Verbi/Coniugazione_latino.aspx), la [tabla de declinaciones](https://drive.google.com/file/d/1IpjJ8pjm8L0iC23gtNrxDRunArQqKglf/view?usp=classroom_web&authuser=0) y el [vocabulario de Cineracula](https://drive.google.com/file/d/1-iv-MG95h6Qm1nMp8we0k2S99PLXOFOi/view?usp=sharing).\n\n*Pulchra puella omnibus mitis in remoto regno habitabat. Cum noverca crudelis et immane vivebat quapropter miserrima sentiebatur. Coqua erat et tabulatum fricabat et vestes stragulosque lavabat et cineres camini excipiebat. Operta cinerum manebat quapropter Cineracula appellabatur. Noverca duas filias aeque crudeles et immanes habebat et pulchritudo et caeruleos oculos et flava coma Cineraculae invidebant.*\n\n*Dies quídam Rex edictum jussit vocans ad convivio omnes virgines regni filii sui uxorem eligendi. Noverca et suas filias exsultaverunt et confestim inceperunt ad convivium parari. Cotidie invicem capillos componebant et frustra cotidie discolores vestes induebant. Cum interea cineracula tristis erat quia unum tantum vestem opertam cinerum habebat.*\n\n*Dies advento exultantes et coloratissimae mater filiasque in raeda profecti sunt dum per fenestram Cineracula observabat. Tristis in stramine postea recumbuit et penitus flevit. Subito cubiculum collustratum est et domina refulgente albo vestito apparuit dicens: De quo lacrimas pulchra Cineracula.*\n\n*Territa, quis es tu, puella quaesivit. Et respondit domina: tua fata pronuba sum, dilectissima puella. Portandi te venio convivium regis. Et ait Cineracula: non vestem nec calceos habeo. Fata manum sustulit statinque Cineraculae vestitum mutatum est a perlucida et quasi vento caerulea sicut coelo tenui veste.*\n\n*Tum fata Cineraculam poposcit ad fenestram appropinquare, confestim manum sustulit statinque cucurbita hortis mutata est a argenteam fulgidam raedam, cuniculos a equos quattuor albos et alacres, mures a elegantes fámulos et feles a raedarius cum manicas lorumque.*\n\n*Iam juxta raedam Cineracula ne calceos habere animadvertit tum fata manum sustulit et puella calceata est crystallinis calceis. Ante profectam fata eam monuit magia media nocte finiretur.*\n\n*Cum Cineracula scalas regiae ascendit invitati omnes conticuere. Quae est prínceps illa et ex quo regno venit? Tan Formosa et splendens erat ne noverca nec filias eam agnoverunt. Illecto heres prínceps accipiendo eam adiit. Cineracula somnium vivebat et principem oblectabat. Juxta ipsum accumbuit et par eius fuit in saltatio prima.*\n\n*In meliore epuli campanae mediae noctis sonuerunt et Cineracula admonitionem Fatae meminit. Statim regiam sine valedicere decessit et cum prínceps regia exiit e conspectu raeda abdierat. Tum prínceps in via crystallinum calceum vidit et animadvertit Cineraculae esse. Eum perdidit citissime exeunte eumque in via deseruit. Princeps jussit arcessere dominam calcei et legatos adiverunt omnes virgines regni. Crystallinum calceum omnes experiebantur sed nullus pes eum aptabat. Cum apud novercam venerunt filiae frusta experti sunt. Tum legatus quaevisit ne reliqua virgo ibi habitaret et ait noverca tantummodo ancillam. Legatus tum inquit omnes virgines regni experturae calceum et ancillam mox apportare jussit.*\n\n*Cineracula experta est crystallinum calceum et tam bene aptaret ut omnes scierunt eum domina esse. Puella praeterea alterum calceum ostendit ac noverca filiasque non possunt adducere Cineracula prínceps convivii fuisset.*\n\n*De te dies nocteque cogitans ait prínceps videns puellan. Ambrosiam comam mulsit et longe et passionate Cineracula osculata est. Nunptiae universo regno nuntiatae sunt et convivium duo milia conviviorum parati est. Cineracula a noverca filiasque nolens vindicare, praesertim eas invitavit. Omnes felices erant et Cineracula pulchritudo, prudentia et sinceritas mirabant.*\n\n*Post nunptiae in sumptuosa regia habitaverunt et liberi multos genuerunt. Et felices viverunt et perdices ederunt.*",
+      "preguntas": [
+        {
+          "id": "cineracula_01",
+          "enunciado": "**Frase 1**\n\n*Dies advento exultantes et coloratissimae mater filiasque in raeda profecti sunt dum per fenestram Cineracula observabat.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_02",
+          "enunciado": "**Frase 2**\n\n*Tristis in stramine postea recumbuit et penitus flevit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_03",
+          "enunciado": "**Frase 3**\n\n*Subito cubiculum collustratum est et domina refulgente albo vestito apparuit dicens: De quo lacrimas pulchra Cineracula.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_04",
+          "enunciado": "**Frase 4**\n\n*Territa, quis es tu, puella quaesivit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_05",
+          "enunciado": "**Frase 5**\n\n*Et respondit domina: tua fata pronuba sum, dilectissima puella.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_06",
+          "enunciado": "**Frase 6**\n\n*Portandi te venio convivium regis.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_07",
+          "enunciado": "**Frase 7**\n\n*Et ait Cineracula: non vestem nec calceos habeo.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_08",
+          "enunciado": "**Frase 8**\n\n*Fata manum sustulit statinque Cineraculae vestitum mutatum est a perlucida et quasi vento caerulea sicut coelo tenui veste.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_09",
+          "enunciado": "**Frase 9**\n\n*Tum fata Cineraculam poposcit ad fenestram appropinquare, confestim manum sustulit statinque cucurbita hortis mutata est a argenteam fulgidam raedam, cuniculos a equos quattuor albos et alacres, mures a elegantes fámulos et feles a raedarius cum manicas lorumque.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_10",
+          "enunciado": "**Frase 10**\n\n*Iam juxta raedam Cineracula ne calceos habere animadvertit tum fata manum sustulit et puella calceata est crystallinis calceis.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_11",
+          "enunciado": "**Frase 11**\n\n*Ante profectam fata eam monuit magia media nocte finiretur.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_12",
+          "enunciado": "**Frase 12**\n\n*Cum Cineracula scalas regiae ascendit invitati omnes conticuere.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_13",
+          "enunciado": "**Frase 13**\n\n*Quae est prínceps illa et ex quo regno venit?*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_14",
+          "enunciado": "**Frase 14**\n\n*Tan Formosa et splendens erat ne noverca nec filias eam agnoverunt.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_15",
+          "enunciado": "**Frase 15**\n\n*Illecto heres prínceps accipiendo eam adiit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_16",
+          "enunciado": "**Frase 16**\n\n*Cineracula somnium vivebat et principem oblectabat.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_17",
+          "enunciado": "**Frase 17**\n\n*Juxta ipsum accumbuit et par eius fuit in saltatio prima.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_18",
+          "enunciado": "**Frase 18**\n\n*In meliore epuli campanae mediae noctis sonuerunt et Cineracula admonitionem Fatae meminit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_19",
+          "enunciado": "**Frase 19**\n\n*Statim regiam sine valedicere decessit et cum prínceps regia exiit e conspectu raeda abdierat.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_20",
+          "enunciado": "**Frase 20**\n\n*Tum prínceps in via crystallinum calceum vidit et animadvertit Cineraculae esse.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_21",
+          "enunciado": "**Frase 21**\n\n*Eum perdidit citissime exeunte eumque in via deseruit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_22",
+          "enunciado": "**Frase 22**\n\n*Princeps jussit arcessere dominam calcei et legatos adiverunt omnes virgines regni.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_23",
+          "enunciado": "**Frase 23**\n\n*Crystallinum calceum omnes experiebantur sed nullus pes eum aptabat.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_24",
+          "enunciado": "**Frase 24**\n\n*Cum apud novercam venerunt filiae frusta experti sunt.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_25",
+          "enunciado": "**Frase 25**\n\n*Tum legatus quaevisit ne reliqua virgo ibi habitaret et ait noverca tantummodo ancillam.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_26",
+          "enunciado": "**Frase 26**\n\n*Legatus tum inquit omnes virgines regni experturae calceum et ancillam mox apportare jussit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_27",
+          "enunciado": "**Frase 27**\n\n*Cineracula experta est crystallinum calceum et tam bene aptaret ut omnes scierunt eum domina esse.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_28",
+          "enunciado": "**Frase 28**\n\n*Puella praeterea alterum calceum ostendit ac noverca filiasque non possunt adducere Cineracula prínceps convivii fuisset.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_29",
+          "enunciado": "**Frase 29**\n\n*De te dies nocteque cogitans ait prínceps videns puellan.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_30",
+          "enunciado": "**Frase 30**\n\n*Ambrosiam comam mulsit et longe et passionate Cineracula osculata est.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_31",
+          "enunciado": "**Frase 31**\n\n*Nunptiae universo regno nuntiatae sunt et convivium duo milia conviviorum parati est.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_32",
+          "enunciado": "**Frase 32**\n\n*Cineracula a noverca filiasque nolens vindicare, praesertim eas invitavit.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_33",
+          "enunciado": "**Frase 33**\n\n*Omnes felices erant et Cineracula pulchritudo, prudentia et sinceritas mirabant.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_34",
+          "enunciado": "**Frase 34**\n\n*Post nunptiae in sumptuosa regia habitaverunt et liberi multos genuerunt.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        },
+        {
+          "id": "cineracula_35",
+          "enunciado": "**Frase 35**\n\n*Et felices viverunt et perdices ederunt.*",
+          "explicacion": "Traduce al español.",
+          "tipo": "parrafo",
+          "obligatoria": false,
+          "puntaje": 1
+        }
+      ]
+    }
+  ]
+}
