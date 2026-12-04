@@ -122,7 +122,7 @@
     "inscripcion_url": "https://drz.academy/producto/circulo-latino/",
     "valor": "157079",
     "numero_participantes": 25,
-    "numero_certificados": 0
+    "numero_certificados": 6
   },
   {
     "id": "cuantica_a_pie_permanente",
@@ -136,5 +136,16 @@
     "pagina_url": "https://drz-academy.github.io/cursos/cuantica-a-pie/",
     "numero_participantes": 8,
     "numero_certificados": 8
+  },
+  {
+    "id": "cosmopedia_agujeros_negros",
+    "nombre": "Cosmopedia: agujeros negros y ondas gravitacionales",
+    "fecha_inicio": "",
+    "fecha_fin": "",
+    "pagina_url": "",
+    "inscripcion_url": "",
+    "valor": "",
+    "numero_participantes": 0,
+    "next_course": true
   }
 ]

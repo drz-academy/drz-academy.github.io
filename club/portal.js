@@ -217,8 +217,12 @@ function renderNextCourse(profile, cursos) {
     const code = String(cupon.codigo || "").trim();
     couponEl.className = "coupon";
     let text = "";
-    if (Number(cupon.precio_final) === 0) {
+    const descNum = parseInt(String(cupon.descuento || "").match(/\d+/)?.[0] || "0", 10);
+    if (descNum >= 100) {
       text = `${cat} · inscripción gratis`.replace(/^ · /, "");
+    } else if (!(Number(cupon.precio_final) > 0)) {
+      // Precio del curso aún por confirmar: solo se informa el descuento.
+      text = `${cat} · ${cupon.descuento || ""} de descuento`.replace(/^ · /, "");
     } else {
       text = `${cat} · ${cupon.descuento || ""} · pagas ${formatCop(cupon.precio_final)}`.replace(/^ · /, "");
     }
