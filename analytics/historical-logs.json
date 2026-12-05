@@ -1,5 +1,731 @@
 [
   {
+    "id": "4772cba0-49a9-45d4-8431-a5d7497d5f38",
+    "timestampServer": "2026-12-04T20:34:13.390Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_click_certificado",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "curso": "Círculo Latino - Ciclo 1",
+      "href": "https://drive.google.com/file/d/1sc5OSotcT0LJZuqYfnBqP0GvYGx1MTKk/view?usp=sharing"
+    },
+    "timestampClient": "2026-12-04T20:34:13.094Z"
+  },
+  {
+    "id": "8dda2622-93cc-4665-9bc3-7d461c1a2298",
+    "timestampServer": "2026-12-04T20:34:07.950Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_visit",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "memberName": "Jorge Ivan Zuluaga",
+      "memberEmail": "zuluagajorge@gmail.com",
+      "categoria": "BRONCE"
+    },
+    "timestampClient": "2026-12-04T20:34:07.610Z"
+  },
+  {
+    "id": "5fc45c29-480b-4d6c-bb2e-b676910f3785",
+    "timestampServer": "2026-12-04T20:21:29.346Z",
+    "ip": "45.237.27.246",
+    "country": "BR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T20:21:25.939Z"
+  },
+  {
+    "id": "f9fa51df-ffac-4ebd-8754-2f046cc3fe21",
+    "timestampServer": "2026-12-04T19:43:05.175Z",
+    "ip": "158.69.73.21",
+    "country": "CA",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T19:42:59.381Z"
+  },
+  {
+    "id": "d2f9dae6-fd02-4436-8107-ba2deee35e5f",
+    "timestampServer": "2026-12-04T19:37:37.624Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_form_certificado",
+    "page": "/club/drz-forms/p/evaluacion-curso.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/p/evaluacion-curso.html?respuesta=vunka7vegs",
+    "referrer": "https://drz-academy.github.io/club/",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "curso": "Círculo Latino - Ciclo 1",
+      "href": "https://drive.google.com/file/d/12r30BH5eowPNV3ER1_iBiNsW_Dr8Rc0Z/view?usp=sharing"
+    },
+    "timestampClient": "2026-12-04T19:37:37.261Z"
+  },
+  {
+    "id": "96cb7166-b4ce-47c1-80d9-eb111e0a12af",
+    "timestampServer": "2026-12-04T19:37:34.557Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?form=evaluacion-curso&curso=circulo_latino",
+    "referrer": "https://drz-academy.github.io/club/",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "evaluacion-curso",
+      "curso": "Círculo Latino - Ciclo 1"
+    },
+    "timestampClient": "2026-12-04T19:37:34.242Z"
+  },
+  {
+    "id": "619d2606-9bcb-4a52-b8d8-38f99bf81350",
+    "timestampServer": "2026-12-04T19:35:51.629Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_click_evaluacion",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "https://drz-academy.github.io/",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "curso": "Círculo Latino - Ciclo 1",
+      "href": "https://drz-academy.github.io/club/drz-forms/drz-form.html?form=evaluacion-curso&curso=circulo_latino"
+    },
+    "timestampClient": "2026-12-04T19:35:51.222Z"
+  },
+  {
+    "id": "8c95f3fe-be58-410c-90cd-24bf54005f6c",
+    "timestampServer": "2026-12-04T19:35:39.765Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_click_classroom",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "https://drz-academy.github.io/",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "curso": "Círculo Latino - Ciclo 1",
+      "href": "https://classroom.google.com/c/ODcwMTM1ODExNzY0?cjc=x3lp4ybw"
+    },
+    "timestampClient": "2026-12-04T19:35:39.383Z"
+  },
+  {
+    "id": "ffadb9eb-dc82-4fca-9b6e-5333bf4b5bda",
+    "timestampServer": "2026-12-04T19:35:25.601Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_visit",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "https://drz-academy.github.io/",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "memberName": "Jorge Ivan Zuluaga",
+      "memberEmail": "zuluagajorge@gmail.com",
+      "categoria": "BRONCE"
+    },
+    "timestampClient": "2026-12-04T19:35:25.268Z"
+  },
+  {
+    "id": "eceab970-dd9a-41f4-9473-b06925c2e2bf",
+    "timestampServer": "2026-12-04T19:35:03.395Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T19:35:02.922Z"
+  },
+  {
+    "id": "c2747d04-7e93-4d04-b0d7-204838e75571",
+    "timestampServer": "2026-12-04T17:31:11.714Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&respuesta=bhz7nm3a4a&edit=true&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "https://drz-academy.github.io/club/drz-forms/p/circulo-latino-c1-a6-traduccion.html?token=seneca&respuesta=bhz7nm3a4a&edit=true",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T17:31:11.410Z"
+  },
+  {
+    "id": "37265ff7-3767-40a5-a6e4-ff4d33aa316e",
+    "timestampServer": "2026-12-04T17:22:57.682Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&respuesta=bhz7nm3a4a&edit=true&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "https://drz-academy.github.io/club/drz-forms/p/circulo-latino-c1-a6-traduccion.html?token=seneca&respuesta=bhz7nm3a4a&edit=true",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T17:22:57.342Z"
+  },
+  {
+    "id": "0c73ddf3-f141-4837-8302-6f2d2ee19ddd",
+    "timestampServer": "2026-12-04T17:07:54.392Z",
+    "ip": "186.169.245.89",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&respuesta=t2bcjd8vdq&edit=true&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "https://drz-academy.github.io/club/drz-forms/p/circulo-latino-c1-a6-traduccion.html?token=seneca&respuesta=t2bcjd8vdq&edit=true",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/29.0 Chrome/136.0.0.0 Mobile Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T17:07:53.864Z"
+  },
+  {
+    "id": "6d850a43-8f2d-4cce-944c-d50729c48194",
+    "timestampServer": "2026-12-04T16:58:47.903Z",
+    "ip": "186.114.49.27",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T16:58:47.485Z"
+  },
+  {
+    "id": "d20e6c40-4971-4cb1-9964-966b27fd657a",
+    "timestampServer": "2026-12-04T16:57:10.600Z",
+    "ip": "186.169.245.89",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "https://classroom.google.com/",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/29.0 Chrome/136.0.0.0 Mobile Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T16:57:10.023Z"
+  },
+  {
+    "id": "615fd77f-728f-4d30-996a-d67825833f74",
+    "timestampServer": "2026-12-04T12:10:06.519Z",
+    "ip": "74.179.68.90",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-04T12:10:05.479Z"
+  },
+  {
+    "id": "dcbd88cb-b902-499b-b85d-12fad54632d2",
+    "timestampServer": "2026-12-04T11:28:47.699Z",
+    "ip": "110.239.220.57",
+    "country": "GB",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T11:28:44.023Z"
+  },
+  {
+    "id": "5913b7f7-7838-4d6d-bdd2-8cd36529c60d",
+    "timestampServer": "2026-12-04T11:24:01.199Z",
+    "ip": "79.156.244.212",
+    "country": "ES",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "https://classroom.google.com/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T11:24:01.251Z"
+  },
+  {
+    "id": "4dacf2b8-33c2-4c8c-a79c-39400e709cca",
+    "timestampServer": "2026-12-04T09:23:30.635Z",
+    "ip": "103.131.147.75",
+    "country": "BD",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T09:23:29.871Z"
+  },
+  {
+    "id": "6b624327-7983-4cb7-ade0-3c7c45151e1a",
+    "timestampServer": "2026-12-04T07:26:24.100Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/cambio-climatico/",
+    "url": "https://drz-academy.github.io/cursos/cambio-climatico/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "cambio-climatico",
+      "courseName": "Cambio Climático"
+    },
+    "timestampClient": "2026-12-04T07:26:23.906Z"
+  },
+  {
+    "id": "efbddc62-99cd-4a60-96c5-50043b35dc36",
+    "timestampServer": "2026-12-04T07:26:02.000Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/cambio-climatico/",
+    "url": "https://drz-academy.github.io/cursos/cambio-climatico/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "cambio-climatico",
+      "courseName": "Cambio Climático"
+    },
+    "timestampClient": "2026-12-04T07:26:01.737Z"
+  },
+  {
+    "id": "211ed5fc-5c7e-46bb-9db4-493adf641fd4",
+    "timestampServer": "2026-12-04T06:32:16.045Z",
+    "ip": "43.128.104.75",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-04T06:32:15.477Z"
+  },
+  {
+    "id": "79d3c2fe-ca1e-4540-a373-992e8e7e0eda",
+    "timestampServer": "2026-12-04T05:01:32.371Z",
+    "ip": "62.194.89.145",
+    "country": "NL",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T05:01:30.834Z"
+  },
+  {
+    "id": "5ae40b87-f668-404f-8d42-89692189eb5b",
+    "timestampServer": "2026-12-04T03:39:33.610Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-04T03:39:33.398Z"
+  },
+  {
+    "id": "4d7d3015-dce6-47e3-bebc-5a95ffaf955d",
+    "timestampServer": "2026-12-04T03:38:57.416Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-04T03:38:57.196Z"
+  },
+  {
+    "id": "b76c4312-3a39-4915-b5f8-be166a5e3f80",
+    "timestampServer": "2026-12-04T03:33:59.457Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/astropython/",
+    "url": "https://drz-academy.github.io/cursos/astropython/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "astropython",
+      "courseName": "AstroPython"
+    },
+    "timestampClient": "2026-12-04T03:33:59.295Z"
+  },
+  {
+    "id": "a4241fc5-3472-4825-96f4-b3a80bfd274b",
+    "timestampServer": "2026-12-04T03:33:38.916Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/astropython/",
+    "url": "https://drz-academy.github.io/cursos/astropython/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "astropython",
+      "courseName": "AstroPython"
+    },
+    "timestampClient": "2026-12-04T03:33:38.769Z"
+  },
+  {
+    "id": "162e17dd-7ea3-420d-bcdb-082c9e93e6eb",
+    "timestampServer": "2026-12-04T03:22:17.570Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/astropython/",
+    "url": "https://drz-academy.github.io/cursos/astropython/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "astropython",
+      "courseName": "AstroPython"
+    },
+    "timestampClient": "2026-12-04T03:22:17.424Z"
+  },
+  {
+    "id": "c967e908-ddf4-4d07-9819-7f54e1766dcc",
+    "timestampServer": "2026-12-04T03:21:55.040Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/astropython/",
+    "url": "https://drz-academy.github.io/cursos/astropython/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "astropython",
+      "courseName": "AstroPython"
+    },
+    "timestampClient": "2026-12-04T03:21:54.809Z"
+  },
+  {
+    "id": "9f90621a-fde5-47c9-955c-578f5d9b0b3f",
+    "timestampServer": "2026-12-04T02:44:52.184Z",
+    "ip": "186.86.32.188",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a4-traduccion",
+    "referrer": "https://classroom.google.com/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a4-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T02:44:51.870Z"
+  },
+  {
+    "id": "ce3a2169-5dd3-45fb-9192-c7015fa5540e",
+    "timestampServer": "2026-12-04T02:30:39.677Z",
+    "ip": "186.86.32.188",
+    "country": "CO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "https://drz-academy.github.io/club/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T02:30:39.546Z"
+  },
+  {
+    "id": "073409c9-c031-4b60-8b63-3ed15d847ede",
+    "timestampServer": "2026-12-04T02:29:29.817Z",
+    "ip": "186.86.32.188",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a3-traduccion",
+    "referrer": "https://drz-academy.github.io/club/drz-forms/p/circulo-latino-c1-a3-traduccion.html?token=seneca",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a3-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T02:29:29.554Z"
+  },
+  {
+    "id": "364e5265-4a72-42b9-97cd-df3c311d6977",
+    "timestampServer": "2026-12-04T02:07:48.835Z",
+    "ip": "186.86.32.188",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?form=circulo-latino-c1-a2-casos&token=seneca",
+    "referrer": "https://classroom.google.com/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a2-casos",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T02:07:48.703Z"
+  },
+  {
+    "id": "c4174259-8e35-41dd-9d6e-df3f4d5d6175",
+    "timestampServer": "2026-12-04T01:59:24.195Z",
+    "ip": "186.86.32.188",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?form=circulo-latino-c1-a1-casos&token=seneca",
+    "referrer": "https://classroom.google.com/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a1-casos",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-04T01:59:23.913Z"
+  },
+  {
+    "id": "46d562bf-592c-4518-b259-5abdcdf2c61e",
+    "timestampServer": "2026-12-04T01:48:09.405Z",
+    "ip": "74.179.68.33",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-04T01:48:09.094Z"
+  },
+  {
+    "id": "29403e3c-b052-472b-a833-597a49171796",
+    "timestampServer": "2026-12-04T01:26:42.840Z",
+    "ip": "103.184.50.29",
+    "country": "ID",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-04T01:26:42.197Z"
+  },
+  {
+    "id": "5a270554-1223-4aab-8714-76a2671fce86",
+    "timestampServer": "2026-12-04T00:23:50.974Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/extraterrestres/",
+    "url": "https://drz-academy.github.io/cursos/extraterrestres/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "extraterrestres",
+      "courseName": "Extraterrestres"
+    },
+    "timestampClient": "2026-12-04T00:23:50.800Z"
+  },
+  {
+    "id": "4831c888-b7f6-498b-8ef4-8065ec98b54c",
+    "timestampServer": "2026-12-04T00:23:24.408Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/extraterrestres/",
+    "url": "https://drz-academy.github.io/cursos/extraterrestres/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "extraterrestres",
+      "courseName": "Extraterrestres"
+    },
+    "timestampClient": "2026-12-04T00:23:24.267Z"
+  },
+  {
+    "id": "7df4f465-db33-4dfb-9855-726036256ac6",
+    "timestampServer": "2026-12-03T21:26:17.089Z",
+    "ip": "190.28.50.117",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/cambio-climatico/",
+    "url": "https://drz-academy.github.io/cursos/cambio-climatico/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+    "language": "es",
+    "details": {
+      "courseId": "cambio-climatico",
+      "courseName": "Cambio Climático"
+    },
+    "timestampClient": "2026-12-03T21:26:16.628Z"
+  },
+  {
+    "id": "f502c3af-fe12-4cbc-a956-50a256e6677e",
+    "timestampServer": "2026-12-03T17:55:28.251Z",
+    "ip": "186.171.24.235",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "https://classroom.google.com/",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/29.0 Chrome/136.0.0.0 Mobile Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-03T17:55:27.885Z"
+  },
+  {
+    "id": "4837e935-d1e8-4758-9634-84e239a722c2",
+    "timestampServer": "2026-12-03T17:19:47.985Z",
+    "ip": "67.218.249.244",
+    "country": "ES",
+    "eventType": "club_click_classroom",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a3-traduccion",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "curso": "Círculo Latino - Ciclo 1",
+      "href": "https://classroom.google.com/c/ODcwMTM1ODExNzY0?cjc=x3lp4ybw"
+    },
+    "timestampClient": "2026-12-03T17:19:47.807Z"
+  },
+  {
+    "id": "47521717-f890-46b3-843b-54f3cb3e1829",
+    "timestampServer": "2026-12-03T17:19:41.375Z",
+    "ip": "67.218.249.244",
+    "country": "ES",
+    "eventType": "club_visit",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a3-traduccion",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "memberName": "Andrés Paipa Merchán",
+      "memberEmail": "andresjpaipa@gmail.com",
+      "categoria": "BRONCE"
+    },
+    "timestampClient": "2026-12-03T17:19:41.128Z"
+  },
+  {
+    "id": "a7a5326e-6093-4188-aa90-b10a7db2d889",
+    "timestampServer": "2026-12-03T16:54:18.506Z",
+    "ip": "190.144.100.194",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a4-traduccion",
+    "referrer": "https://www.google.com/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a4-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-03T16:54:17.658Z"
+  },
+  {
     "id": "4375af80-fb62-4196-8d50-4e706ff5ebf4",
     "timestampServer": "2026-12-03T14:40:33.491Z",
     "ip": "190.144.100.194",
