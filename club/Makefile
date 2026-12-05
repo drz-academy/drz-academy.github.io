@@ -31,6 +31,10 @@ certificados:
 certificados-drive:
 	$(PYTHON) $(BIN)/enlazar_certificados.py
 
+# Lista y escribe el HTML. No envía. Para mandar: python3 bin/enviar_certificados_curso.py --enviar
+certificados-correo:
+	$(PYTHON) $(BIN)/enviar_certificados_curso.py $(if $(CURSO),--curso $(CURSO),)
+
 certificados-curso:
 	@if [ -z "$(EXCEL)" ]; then \
 		echo "Uso: make certificados-curso EXCEL=\"ruta/al/archivo.xlsx\""; \

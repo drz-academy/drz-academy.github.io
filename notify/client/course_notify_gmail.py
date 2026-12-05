@@ -3,11 +3,15 @@
 
 from __future__ import annotations
 
+import mimetypes
 import smtplib
 import time
+from email.mime.application import MIMEApplication
+from email.mime.base import MIMEBase
 from email.mime.image import MIMEImage
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+from email import encoders
 from email.utils import formataddr, make_msgid
 from pathlib import Path
 
@@ -39,6 +43,31 @@ def _attach_inline_images(root: MIMEMultipart, inline_images: list | None) -> No
         root.attach(part)
 
 
+def _attach_files(root: MIMEMultipart, attachments: list | None) -> None:
+    for item in attachments or []:
+        if isinstance(item, (str, Path)):
+            path = Path(item)
+            filename = path.name
+        else:
+            path = Path(str(item.get("path") or ""))
+            filename = str(item.get("filename") or path.name).strip() or path.name
+        if not path.is_file():
+            continue
+        data = path.read_bytes()
+        ctype, _ = mimetypes.guess_type(str(path))
+        if path.suffix.lower() == ".pdf" or ctype == "application/pdf":
+            part = MIMEApplication(data, _subtype="pdf")
+        elif ctype:
+            maintype, subtype = ctype.split("/", 1)
+            part = MIMEBase(maintype, subtype)
+            part.set_payload(data)
+            encoders.encode_base64(part)
+        else:
+            part = MIMEApplication(data)
+        part.add_header("Content-Disposition", "attachment", filename=filename)
+        root.attach(part)
+
+
 def build_message(
     *,
     user: str,
@@ -48,6 +77,7 @@ def build_message(
     from_name: str = DEFAULT_FROM_NAME,
     unsubscribe_url: str = "",
     inline_images: list | None = None,
+    attachments: list | None = None,
 ) -> MIMEMultipart:
     if unsubscribe_url:
         footer = f'<br><br><hr style="border:0; border-top:1px solid #eee;"><p style="font-size: 12px; color: #777; text-align: center;">¿No deseas recibir más correos como este? <a href="{unsubscribe_url}" style="color:#007bff;">Desuscribirme</a></p>'
@@ -58,10 +88,22 @@ def build_message(
     alt.attach(MIMEText(html_body, "html", "utf-8"))
 
     images = [item for item in (inline_images or []) if item]
-    msg: MIMEMultipart = MIMEMultipart("related") if images else alt
-    if images:
-        msg.attach(alt)
-        _attach_inline_images(msg, images)
+    files = [item for item in (attachments or []) if item]
+    if images or files:
+        msg: MIMEMultipart = MIMEMultipart("mixed" if files else "related")
+        if images and files:
+            related = MIMEMultipart("related")
+            related.attach(alt)
+            _attach_inline_images(related, images)
+            msg.attach(related)
+        elif images:
+            msg.attach(alt)
+            _attach_inline_images(msg, images)
+        else:
+            msg.attach(alt)
+        _attach_files(msg, files)
+    else:
+        msg = alt
 
     msg["Subject"] = subject
     msg["From"] = formataddr((from_name, user))
@@ -166,6 +208,7 @@ def send_gmail_bulk(
                 from_name=from_name,
                 unsubscribe_url=msg_data.get("unsub", ""),
                 inline_images=msg_data.get("inline") or None,
+                attachments=msg_data.get("attachments") or None,
             )
             
             try:
