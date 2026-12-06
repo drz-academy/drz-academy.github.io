@@ -1,5 +1,105 @@
 [
   {
+    "id": "725cc43a-a5c1-4a40-8de1-3f920f1afc64",
+    "timestampServer": "2026-12-06T20:39:31.832Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/python-fin-del-mundo/",
+    "url": "https://drz-academy.github.io/cursos/python-fin-del-mundo/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "python-fin-del-mundo",
+      "courseName": "Python para el fin del mundo"
+    },
+    "timestampClient": "2026-12-06T20:39:31.706Z"
+  },
+  {
+    "id": "01a02ac5-5721-4688-82d7-acf59dff9707",
+    "timestampServer": "2026-12-06T20:39:07.642Z",
+    "ip": "8.222.153.52",
+    "country": "SG",
+    "eventType": "course_page_view",
+    "page": "/cursos/python-fin-del-mundo/",
+    "url": "https://drz-academy.github.io/cursos/python-fin-del-mundo/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "python-fin-del-mundo",
+      "courseName": "Python para el fin del mundo"
+    },
+    "timestampClient": "2026-12-06T20:39:07.523Z"
+  },
+  {
+    "id": "d14d37ed-2a35-49e5-8a21-3db6e75ff80e",
+    "timestampServer": "2026-12-06T17:48:19.148Z",
+    "ip": "66.249.88.163",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "http://www.google.com/search",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)  AppleWebKit/537.36 (KHTML, like Gecko; Google Web Preview)  Chrome/157.0.8103.78 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-06T17:48:18.753Z"
+  },
+  {
+    "id": "09a41677-657c-441a-a079-54807f9fa2af",
+    "timestampServer": "2026-12-06T16:52:08.621Z",
+    "ip": "169.224.104.116",
+    "country": "IQ",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-06T16:52:07.518Z"
+  },
+  {
+    "id": "125450de-e9ed-4d89-9b9f-0e4694c3d8dd",
+    "timestampServer": "2026-12-06T02:35:21.683Z",
+    "ip": "170.233.183.147",
+    "country": "BR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-06T02:35:19.644Z"
+  },
+  {
+    "id": "f6c4ac9d-8f57-43e7-b14c-e28f740d45e9",
+    "timestampServer": "2026-12-06T01:15:36.495Z",
+    "ip": "2a03:2880:21ff:47::",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_mdekoi6muLL9lRlOdp9Di3eiAylwMO40aKKUwOVowwDrNqrIk6VVt3NeudQ_aem_8XYjUa5fH4g5yhu5-aDT9g",
+    "referrer": "https://www.facebook.com/",
+    "userAgent": "Mozilla/5.0 (Linux; Android 12; 220733SG Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 [FBAN/EMA;FBLC/bs_BA;FBAV/540.0.0.10.104;FB_FW/1;FBBV/1123075018;FBDM/DisplayMetrics{density=2.0, width=720, height=1454, scaledDensity=2.0, xdpi=269.21, ydpi=269.21};]",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-06T01:15:36.254Z"
+  },
+  {
     "id": "8fa283db-1d41-4093-b263-50c63ebdcb2a",
     "timestampServer": "2026-12-05T19:58:35.198Z",
     "ip": "46.150.86.162",
