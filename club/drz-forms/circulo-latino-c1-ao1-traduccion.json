@@ -10,11 +10,11 @@
   "token_docente": "armavirumquecanotroiaequiprimusaboris",
   "boton": "Grabar",
   "titulo_gracias": "¡Gracias por completar tu actividad!",
-  "mensaje_gracias": "Ya registramos tus respuestas. Conserva el enlace para volver a editarlas más tarde.",
-  "mostrar_respuestas": false,
+  "mensaje_gracias": "Ya registramos tus respuestas. Abajo puedes ver tu puntaje y la revisión (correctas en verde; incorrectas en rojo, con la clave).",
+  "mostrar_respuestas": true,
   "examen": true,
-  "muestra_puntaje": false,
-  "muestra_respuestas": false,
+  "muestra_puntaje": true,
+  "muestra_respuestas": "todas",
   "repeticiones": 0,
   "requiere_curso": false,
   "revela_certificado": false,
@@ -55,7 +55,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Llegado el día, la madre y las hijas, animadísimas y muy pintarrajeadas, salieron en una carroza, en tanto que Cenicienta las miraba por una ventana."
         },
         {
           "id": "cineracula_02",
@@ -63,7 +64,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Muy triste, se recostó en su camastro y lloró desconsolada."
         },
         {
           "id": "cineracula_03",
@@ -71,7 +73,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "De repente la estancia se iluminó y apareció una mujer con vestido blanco que le dijo: «¿Por qué lloras, linda Cenicienta?»"
         },
         {
           "id": "cineracula_04",
@@ -79,7 +82,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Aterrada, la niña le preguntó: «¿Quién eres?»"
         },
         {
           "id": "cineracula_05",
@@ -87,7 +91,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Y la mujer le respondió: «Soy tu Hada Madrina, querida niña.»"
         },
         {
           "id": "cineracula_06",
@@ -95,7 +100,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "«Vengo a llevarte al banquete del rey.»"
         },
         {
           "id": "cineracula_07",
@@ -103,7 +109,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Cenicienta le dijo entonces: «No tengo vestido ni zapatos.»"
         },
         {
           "id": "cineracula_08",
@@ -111,7 +118,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "El hada levantó la mano y al instante los harapos de Cenicienta se convirtieron en un tenue vestido, vaporoso como el viento y azul como el cielo."
         },
         {
           "id": "cineracula_09",
@@ -119,7 +127,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Luego el Hada le dijo a Cenicienta que se acercara a la ventana; entonces levantó la mano y, al instante, una calabaza del huerto se convirtió en una refulgente carroza plateada, los conejos se transformaron en cuatro caballos blancos y briosos, los ratones en sirvientes elegantes y el gato en un cochero de guantes y fusta."
         },
         {
           "id": "cineracula_10",
@@ -127,7 +136,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Ya al pie de la carroza, Cenicienta se dio cuenta de que no tenía zapatos. Entonces el hada levantó la mano y la niña quedó calzada con dos zapatillas de cristal."
         },
         {
           "id": "cineracula_11",
@@ -135,7 +145,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Antes de que partiera, el hada le advirtió que la magia terminaría a la media noche."
         },
         {
           "id": "cineracula_12",
@@ -143,7 +154,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Cuando Cenicienta subió las escalas del palacio real, todos los invitados callaron."
         },
         {
           "id": "cineracula_13",
@@ -151,7 +163,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "¿Quién es esa princesa y de qué reino viene?"
         },
         {
           "id": "cineracula_14",
@@ -159,7 +172,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Estaba tan hermosa y esplendente, que ni siquiera la madrastra y sus hijas la reconocieron."
         },
         {
           "id": "cineracula_15",
@@ -167,7 +181,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "El príncipe heredero, atraído por ella, salió a recibirla."
         },
         {
           "id": "cineracula_16",
@@ -175,7 +190,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Cenicienta vivía un sueño y deleitaba al príncipe."
         },
         {
           "id": "cineracula_17",
@@ -183,7 +199,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Se sentó a la mesa junto a él y fue su pareja en el baile inaugural."
         },
         {
           "id": "cineracula_18",
@@ -191,7 +208,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "En lo mejor del banquete sonaron las campanas de media noche y Cenicienta se acordó de la advertencia del hada."
         },
         {
           "id": "cineracula_19",
@@ -199,7 +217,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Inmediatamente salió del palacio sin despedirse y cuando el príncipe salió también del palacio, la carroza ya se había perdido de vista."
         },
         {
           "id": "cineracula_20",
@@ -207,7 +226,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Entonces el príncipe vio un zapato de cristal en la vía y comprendió que era de Cenicienta."
         },
         {
           "id": "cineracula_21",
@@ -215,7 +235,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Lo perdió al salir tan de prisa y lo dejó abandonado en la vía."
         },
         {
           "id": "cineracula_22",
@@ -223,7 +244,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Entonces el príncipe ordenó que le trajeran a la dueña de ese zapato y los delegados empezaron a visitar a todas las mujeres solteras del reino."
         },
         {
           "id": "cineracula_23",
@@ -231,7 +253,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Todas se probaban el zapato, pero no ajustaba en ningún pie."
         },
         {
           "id": "cineracula_24",
@@ -239,7 +262,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Cuando vinieron a casa de la madrastra, las hijas probaron inútilmente."
         },
         {
           "id": "cineracula_25",
@@ -247,7 +271,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Entonces el delegado preguntó si no había allí ninguna otra mujer soltera y la madrastra le respondió que sólo la criada."
         },
         {
           "id": "cineracula_26",
@@ -255,7 +280,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "El legado le recordó que todas las solteras debían probarse el zapato y ordenó que trajeran inmediatamente a la criada."
         },
         {
           "id": "cineracula_27",
@@ -263,7 +289,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Cenicienta se probó el zapato de cristal y le ajustó tan bien, que todos supieron que ella era su dueña."
         },
         {
           "id": "cineracula_28",
@@ -271,7 +298,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "La niña mostró entonces el otro zapato y la madrastra y sus hijas no podían creer que Cenicienta hubiera sido la princesa del banquete."
         },
         {
           "id": "cineracula_29",
@@ -279,7 +307,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Cuando el príncipe vio a Cenicienta le dijo: «He pensado en ti día y noche.»"
         },
         {
           "id": "cineracula_30",
@@ -287,7 +316,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Acarició su cabellera dorada y le dio a Cenicienta un beso largo y apasionado."
         },
         {
           "id": "cineracula_31",
@@ -295,7 +325,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "La boda se anunció por todo el reino y se preparó un banquete para dos mil invitados."
         },
         {
           "id": "cineracula_32",
@@ -303,7 +334,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Cenicienta, que no quería vengarse de la madrastra y sus hijas, las invitó muy especialmente."
         },
         {
           "id": "cineracula_33",
@@ -311,7 +343,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Todos estaban felices y admiraban la belleza, la prudencia y la sinceridad de Cenicienta."
         },
         {
           "id": "cineracula_34",
@@ -319,7 +352,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Después de la boda vivieron en un suntuoso palacio y tuvieron muchos hijos."
         },
         {
           "id": "cineracula_35",
@@ -327,7 +361,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Y vivieron felices y comieron perdices."
         }
       ]
     }

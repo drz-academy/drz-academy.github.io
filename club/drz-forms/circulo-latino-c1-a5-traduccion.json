@@ -10,11 +10,11 @@
   "token_docente": "armavirumquecanotroiaequiprimusaboris",
   "boton": "Grabar",
   "titulo_gracias": "¡Gracias por completar tu actividad!",
-  "mensaje_gracias": "Ya registramos tus respuestas. Conserva el enlace para volver a editarlas más tarde.",
-  "mostrar_respuestas": false,
+  "mensaje_gracias": "Ya registramos tus respuestas. Abajo puedes ver tu puntaje y la revisión (correctas en verde; incorrectas en rojo, con la clave).",
+  "mostrar_respuestas": true,
   "examen": true,
-  "muestra_puntaje": false,
-  "muestra_respuestas": false,
+  "muestra_puntaje": true,
+  "muestra_respuestas": "todas",
   "repeticiones": 0,
   "requiere_curso": false,
   "revela_certificado": false,
@@ -55,7 +55,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Una hermosa niña, dulce con todo el mundo, habitaba en un lejano reino."
         },
         {
           "id": "cineracula_02",
@@ -63,7 +64,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Vivía con una madrastra cruel y despiadada por lo cual se sentía muy miserable."
         },
         {
           "id": "cineracula_03",
@@ -71,7 +73,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Era la cocinera, fregaba los pisos, lavaba los vestidos y la ropa y limpiaba las cenizas de la chimenea."
         },
         {
           "id": "cineracula_04",
@@ -79,7 +82,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Se mantenía cubierta de ceniza por lo cual la llamaban Cenicienta."
         },
         {
           "id": "cineracula_05",
@@ -87,7 +91,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "La madrastra tenía dos hijas igualmente crueles y despiadadas, que envidiaban la belleza y los ojos azules y la cabellera rubia de Cenicienta."
         },
         {
           "id": "cineracula_06",
@@ -95,7 +100,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Un día el rey difundió un edicto por el que invitaba a un banquete a todas las mujeres casaderas del reino, con el fin de escoger esposa para su hijo."
         },
         {
           "id": "cineracula_07",
@@ -103,7 +109,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "La madrastra y sus hijas estaban felices e inmediatamente empezaron a prepararse para el banquete."
         },
         {
           "id": "cineracula_08",
@@ -111,7 +118,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Todos los días se arreglaban mutuamente los cabellos y todos los días se probaban sin éxito vestidos de colores."
         },
         {
           "id": "cineracula_09",
@@ -119,7 +127,8 @@
           "explicacion": "Traduce al español.",
           "tipo": "parrafo",
           "obligatoria": false,
-          "puntaje": 1
+          "puntaje": 1,
+          "respuesta": "Mientras tanto, Cenicienta estaba triste porque no tenía sino un vestido cubierto de cenizas."
         }
       ]
     }
