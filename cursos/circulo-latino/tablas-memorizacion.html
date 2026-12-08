@@ -1,0 +1,5353 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Tablas para memorizar — Círculo Latino (Ciclo 1)</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+    :root { --ink: #1a1a1a; --line: #ccc; }
+    html { background: #fff; }
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--ink); line-height: 1.35;
+      max-width: min(1200px, 96vw); margin: 0 auto; padding: 1.25rem 1rem 3rem;
+    }
+    header#title-block-header { margin: 0 0 1.5rem; }
+    header#title-block-header h1.title { font-size: 1.6rem; margin: 0 0 0.35rem; }
+    header#title-block-header p.subtitle {
+      font-size: 1rem; font-weight: normal; font-style: italic; color: #444; margin: 0;
+    }
+    h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; }
+    h3 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+    p { margin: 0.4rem 0 0.8rem; }
+    table { border-collapse: collapse; width: 100%; margin: 0 0 1.25rem; font-size: 0.8rem; }
+    th, td {
+      border: none; border-bottom: 1px solid var(--line);
+      padding: 0.28rem 0.5rem; text-align: left; vertical-align: top;
+    }
+    thead th { border-bottom: 1.5px solid var(--ink); font-weight: 600; }
+    tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+    table.paradigm th, table.paradigm td { white-space: nowrap; }
+    /* Content-adaptive prose tables: shrink label cols, give Ejemplo the rest */
+    table.wrap {
+      table-layout: auto;
+      width: 100%;
+      font-size: 0.88rem;
+    }
+    table.wrap colgroup { display: none; } /* ignore pandoc equal % widths */
+    table.wrap th, table.wrap td {
+      white-space: normal;
+      width: auto;
+    }
+    table.wrap th:not(:last-child),
+    table.wrap td:not(:last-child) {
+      white-space: nowrap;
+      width: 1%;
+      padding-right: 0.85rem;
+    }
+    table.wrap th:last-child,
+    table.wrap td:last-child {
+      white-space: normal;
+      width: auto;
+      overflow-wrap: break-word;
+    }
+    table.cuento { table-layout: fixed; font-size: 0.95rem; width: 100%; }
+    table.cuento th, table.cuento td {
+      white-space: normal; overflow-wrap: break-word; width: 50%;
+    }
+    em { font-style: italic; }
+    hr { display: none; }
+    .story { break-inside: auto; }
+    @media print {
+      h2 {
+        break-before: page; page-break-before: always;
+        break-after: avoid; page-break-after: avoid;
+      }
+      h2:first-of-type, h2#lemas {
+        break-before: auto; page-break-before: auto;
+      }
+      h3, h3 + p { break-after: avoid; page-break-after: avoid; }
+      h3[id^="ª-conjugación"] { break-before: avoid; page-break-before: avoid; }
+      table.paradigm { break-inside: avoid; page-break-inside: avoid; }
+      table.wrap { break-inside: auto; page-break-inside: auto; }
+      table.wrap thead { display: table-header-group; }
+      table.wrap tr { break-inside: avoid; page-break-inside: avoid; }
+      h3[id^="ª-conjugación"] + table {
+        break-inside: auto; page-break-inside: auto;
+        break-before: avoid; page-break-before: avoid;
+      }
+      table.cuento { break-inside: auto; page-break-inside: auto; }
+      table.cuento thead { display: table-header-group; }
+      table.cuento tr { break-inside: avoid; page-break-inside: avoid; }
+      .story { break-inside: auto; page-break-inside: auto; }
+      .story-start {
+        break-inside: avoid; page-break-inside: avoid;
+        break-after: avoid; page-break-after: avoid;
+      }
+      .story > table.cuento { break-before: avoid; page-break-before: avoid; }
+    }
+  </style>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("table").forEach((table) => {
+      const heads = [...table.querySelectorAll("th")].map((th) => th.textContent.trim());
+      const first = heads[0] || "";
+      if (first === "Latín") {
+        table.classList.add("cuento");
+        // remove equal-width colgroup if present
+        table.querySelectorAll("colgroup").forEach((c) => c.remove());
+        const prevP = table.previousElementSibling;
+        const prevH = prevP && prevP.tagName === "P" ? prevP.previousElementSibling : table.previousElementSibling;
+        const h3 = (prevP && prevP.tagName === "P" && prevH && prevH.tagName === "H3")
+          ? prevH
+          : (table.previousElementSibling && table.previousElementSibling.tagName === "H3"
+              ? table.previousElementSibling : null);
+        if (h3) {
+          const wrap = document.createElement("div");
+          wrap.className = "story";
+          const start = document.createElement("div");
+          start.className = "story-start";
+          h3.parentNode.insertBefore(wrap, h3);
+          start.appendChild(h3);
+          if (prevP && prevP.tagName === "P") start.appendChild(prevP);
+          wrap.appendChild(start);
+          wrap.appendChild(table);
+        }
+        return;
+      }
+      if (heads.includes("Ejemplo") || heads.includes("Adverbio/Enclítico") || heads.includes("Grupo") || heads.includes("Lema") || heads.includes("Verbos") || heads.includes("Positivo")) {
+        table.classList.add("wrap");
+        table.querySelectorAll("colgroup").forEach((c) => c.remove());
+        table.removeAttribute("style");
+        return;
+      }
+      if (first === "Caso") {
+        table.classList.add("paradigm");
+      }
+    });
+  });
+  </script>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Tablas para memorizar — Círculo Latino (Ciclo 1)</h1>
+<p class="subtitle">una guía de Antonio Bernal, compilada por Jorge I.
+Zuluaga</p>
+</header>
+<h2 id="vista-general-de-terminaciones">1. Vista general de
+terminaciones</h2>
+<p>Código del sustantivo: declinación.género.número[.Irr.] — p. ej.
+agrícola (1.m.sg.), núptiae (1.f.pl.Irr.).</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>1.ª m/f</th>
+<th>2.ª m/f</th>
+<th>2.ª n</th>
+<th>3.ª m/f</th>
+<th>3.ª n</th>
+<th>4.ª m/f</th>
+<th>4.ª n</th>
+<th>5.ª m/f</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>-a</td>
+<td>-us / -er</td>
+<td>-um</td>
+<td>ø / -is</td>
+<td>-us / -e / ø</td>
+<td>-us</td>
+<td>-u</td>
+<td>-es</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>-ae</td>
+<td>-i</td>
+<td>-i</td>
+<td>-is</td>
+<td>-is</td>
+<td>-us</td>
+<td>-us</td>
+<td>-ei</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>-am</td>
+<td>-um</td>
+<td>-um</td>
+<td>-em</td>
+<td>= Nom.</td>
+<td>-um</td>
+<td>-u</td>
+<td>-em</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>-ae</td>
+<td>-o</td>
+<td>-o</td>
+<td>-i</td>
+<td>-i</td>
+<td>-ui</td>
+<td>-u</td>
+<td>-ei</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>-a</td>
+<td>-o</td>
+<td>-o</td>
+<td>-e (-i)</td>
+<td>-e / -i</td>
+<td>-u</td>
+<td>-u</td>
+<td>-e</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>-a</td>
+<td>-e / -er</td>
+<td>-um</td>
+<td>ø / -is</td>
+<td>-us / -e / ø</td>
+<td>-us</td>
+<td>-u</td>
+<td>-es</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>-ae</td>
+<td>-i</td>
+<td>-a</td>
+<td>-es</td>
+<td>-a</td>
+<td>-us</td>
+<td>-ua</td>
+<td>-es</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>-arum</td>
+<td>-orum</td>
+<td>-orum</td>
+<td>-um / -ium</td>
+<td>-um / -ium</td>
+<td>-uum</td>
+<td>-uum</td>
+<td>-erum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>-as</td>
+<td>-os</td>
+<td>-a</td>
+<td>-es</td>
+<td>-a</td>
+<td>-us</td>
+<td>-ua</td>
+<td>-es</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>-is</td>
+<td>-is</td>
+<td>-is</td>
+<td>-ibus</td>
+<td>-ibus</td>
+<td>-ibus</td>
+<td>-ibus</td>
+<td>-ebus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>-is</td>
+<td>-is</td>
+<td>-is</td>
+<td>-ibus</td>
+<td>-ibus</td>
+<td>-ibus</td>
+<td>-ibus</td>
+<td>-ebus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>-ae</td>
+<td>-i</td>
+<td>-a</td>
+<td>-es</td>
+<td>-a</td>
+<td>-us</td>
+<td>-ua</td>
+<td>-es</td>
+</tr>
+</tbody>
+</table>
+<h2 id="primera-declinación">2. Primera declinación</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>puélla (1.f.)</th>
+<th>aqua (1.f.)</th>
+<th>nauta (1.m.)</th>
+<th>rosa (1.f.)</th>
+<th>agrícola (1.m.)</th>
+<th>poéta (1.m.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>niña</em></td>
+<td><em>agua</em></td>
+<td><em>navegante</em></td>
+<td><em>rosa</em></td>
+<td><em>campesino</em></td>
+<td><em>poeta</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>puélla</td>
+<td>aqua</td>
+<td>nauta</td>
+<td>rosa</td>
+<td>agrícola</td>
+<td>poéta</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>puéllae</td>
+<td>aquae</td>
+<td>nautae</td>
+<td>rosae</td>
+<td>agrícolae</td>
+<td>poétae</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>puéllam</td>
+<td>aquam</td>
+<td>nautam</td>
+<td>rosam</td>
+<td>agrícolam</td>
+<td>poétam</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>puéllae</td>
+<td>aquae</td>
+<td>nautae</td>
+<td>rosae</td>
+<td>agrícolae</td>
+<td>poétae</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>puélla</td>
+<td>aqua</td>
+<td>nauta</td>
+<td>rosa</td>
+<td>agrícola</td>
+<td>poéta</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>puélla</td>
+<td>aqua</td>
+<td>nauta</td>
+<td>rosa</td>
+<td>agrícola</td>
+<td>poéta</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>puéllae</td>
+<td>aquae</td>
+<td>nautae</td>
+<td>rosae</td>
+<td>agrícolae</td>
+<td>poétae</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>puellárum</td>
+<td>aquárum</td>
+<td>nautárum</td>
+<td>rosárum</td>
+<td>agricolárum</td>
+<td>poetárum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>puéllas</td>
+<td>aquas</td>
+<td>nautas</td>
+<td>rosas</td>
+<td>agrícolas</td>
+<td>poétas</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>puéllis</td>
+<td>aquis</td>
+<td>nautis</td>
+<td>rosis</td>
+<td>agrícolis</td>
+<td>poétis</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>puéllis</td>
+<td>aquis</td>
+<td>nautis</td>
+<td>rosis</td>
+<td>agrícolis</td>
+<td>poétis</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>puéllae</td>
+<td>aquae</td>
+<td>nautae</td>
+<td>rosae</td>
+<td>agrícolae</td>
+<td>poétae</td>
+</tr>
+</tbody>
+</table>
+<h3 id="primera-declinación-cont.">Primera declinación (Cont.)</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>fémina (1.f.)</th>
+<th>fília (1.f.)</th>
+<th>regína (1.f.)</th>
+<th>núptiae (1.f.pl.Irr.)</th>
+<th>delíciae (1.f.pl.Irr.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>mujer</em></td>
+<td><em>hija</em></td>
+<td><em>reina</em></td>
+<td><em>nupcias</em></td>
+<td><em>delicias</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>fémina</td>
+<td>fília</td>
+<td>regína</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>féminae</td>
+<td>fíliae</td>
+<td>regínae</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>féminam</td>
+<td>fíliam</td>
+<td>regínam</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>féminae</td>
+<td>fíliae</td>
+<td>regínae</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>fémina</td>
+<td>fília</td>
+<td>regína</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>fémina</td>
+<td>fília</td>
+<td>regína</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>féminae</td>
+<td>fíliae</td>
+<td>regínae</td>
+<td>núptiae</td>
+<td>delíciae</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>feminárum</td>
+<td>filiárum</td>
+<td>reginárum</td>
+<td>nuptiárum</td>
+<td>deliciárum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>féminas</td>
+<td>fílias</td>
+<td>regínas</td>
+<td>núptias</td>
+<td>delícias</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>féminis</td>
+<td>filiabus</td>
+<td>regínis</td>
+<td>núptiis</td>
+<td>delíciis</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>féminis</td>
+<td>filiabus</td>
+<td>regínis</td>
+<td>núptiis</td>
+<td>delíciis</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>féminae</td>
+<td>fíliae</td>
+<td>regínae</td>
+<td>núptiae</td>
+<td>delíciae</td>
+</tr>
+</tbody>
+</table>
+<h2 id="segunda-declinación">3. Segunda declinación</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>dóminus (2.m.)</th>
+<th>puer (2.m.)</th>
+<th>magíster (2.m.)</th>
+<th>vir (2.m.)</th>
+<th>templum (2.n.)</th>
+<th>ager (2.m.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>señor</em></td>
+<td><em>niño</em></td>
+<td><em>maestro</em></td>
+<td><em>varón</em></td>
+<td><em>templo</em></td>
+<td><em>campo</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>dóminus</td>
+<td>puer</td>
+<td>magíster</td>
+<td>vir</td>
+<td>templum</td>
+<td>ager</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>dómini</td>
+<td>púeri</td>
+<td>magístri</td>
+<td>viri</td>
+<td>templi</td>
+<td>agri</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>dóminum</td>
+<td>púerum</td>
+<td>magístrum</td>
+<td>virum</td>
+<td>templum</td>
+<td>agrum</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>dómino</td>
+<td>púero</td>
+<td>magístro</td>
+<td>viro</td>
+<td>templo</td>
+<td>agro</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>dómino</td>
+<td>púero</td>
+<td>magístro</td>
+<td>viro</td>
+<td>templo</td>
+<td>agro</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td><strong>dómine</strong></td>
+<td>puer</td>
+<td>magíster</td>
+<td>vir</td>
+<td>templum</td>
+<td>ager</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>dómini</td>
+<td>púeri</td>
+<td>magístri</td>
+<td>viri</td>
+<td>templa</td>
+<td>agri</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>dominórum</td>
+<td>puerórum</td>
+<td>magistrórum</td>
+<td>virórum</td>
+<td>templórum</td>
+<td>agrórum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>dóminos</td>
+<td>púeros</td>
+<td>magístros</td>
+<td>viros</td>
+<td>templa</td>
+<td>agros</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>dóminis</td>
+<td>púeris</td>
+<td>magístris</td>
+<td>viris</td>
+<td>templis</td>
+<td>agris</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>dóminis</td>
+<td>púeris</td>
+<td>magístris</td>
+<td>viris</td>
+<td>templis</td>
+<td>agris</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>dómini</td>
+<td>púeri</td>
+<td>magístri</td>
+<td>viri</td>
+<td>templa</td>
+<td>agri</td>
+</tr>
+</tbody>
+</table>
+<h3 id="segunda-declinación-cont.">Segunda declinación (Cont.)</h3>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>fílius (2.m.Irr.)</th>
+<th>Deus (2.m.Irr.)</th>
+<th>liber (2.m.)</th>
+<th>líberī (2.m.pl.Irr.)</th>
+<th>consílium (2.n.Irr.)</th>
+<th>gládius (2.m.Irr.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>hijo</em></td>
+<td><em>Dios</em></td>
+<td><em>libro</em></td>
+<td><em>hijos</em></td>
+<td><em>consejo</em></td>
+<td><em>espada</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>fílius</td>
+<td>Deus</td>
+<td>liber</td>
+<td>—</td>
+<td>consílium</td>
+<td>gládius</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>fílii / <strong>fili</strong></td>
+<td>Dei</td>
+<td>libri</td>
+<td>—</td>
+<td>consílii / <strong>consíli</strong></td>
+<td>gládii</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>fílium</td>
+<td>Deum</td>
+<td>librum</td>
+<td>—</td>
+<td>consílium</td>
+<td>gládium</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>fílio</td>
+<td>Deo</td>
+<td>libro</td>
+<td>—</td>
+<td>consílio</td>
+<td>gládio</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>fílio</td>
+<td>Deo</td>
+<td>libro</td>
+<td>—</td>
+<td>consílio</td>
+<td>gládio</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td><strong>fili</strong></td>
+<td>Deus / <strong>Deus</strong></td>
+<td>liber</td>
+<td>—</td>
+<td>consílium</td>
+<td>gladi</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>fílii</td>
+<td>Dei</td>
+<td>libri</td>
+<td>líberī</td>
+<td>consília</td>
+<td>gládii</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>filiórum</td>
+<td>Deórum / <strong>Deum</strong></td>
+<td>librórum</td>
+<td>liberórum</td>
+<td>consiliórum</td>
+<td>gladiórum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>fílios</td>
+<td>Deos</td>
+<td>libros</td>
+<td>líberos</td>
+<td>consília</td>
+<td>gládios</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>fíliis</td>
+<td>Deis</td>
+<td>libris</td>
+<td>líberis</td>
+<td>consíliis</td>
+<td>gládiis</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>fíliis</td>
+<td>Deis</td>
+<td>libris</td>
+<td>líberis</td>
+<td>consíliis</td>
+<td>gládiis</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>fílii</td>
+<td>Dei</td>
+<td>libri</td>
+<td>líberī</td>
+<td>consília</td>
+<td>gládii</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tercera-declinación">4. Tercera declinación</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>civis (3.m.)</th>
+<th>ovis (3.f.)</th>
+<th>homo (3.m.)</th>
+<th>corpus (3.n.)</th>
+<th>urbs (3.f.)</th>
+<th>rex (3.m.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>ciudadano</em></td>
+<td><em>oveja</em></td>
+<td><em>hombre</em></td>
+<td><em>cuerpo</em></td>
+<td><em>ciudad</em></td>
+<td><em>rey</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>civis</td>
+<td>ovis</td>
+<td>homo</td>
+<td>corpus</td>
+<td>urbs</td>
+<td>rex</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>civis</td>
+<td>ovis</td>
+<td>hóminis</td>
+<td>córporis</td>
+<td>urbis</td>
+<td>regis</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>civem</td>
+<td>ovem</td>
+<td>hóminem</td>
+<td>corpus</td>
+<td>urbem</td>
+<td>regem</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>civi</td>
+<td>ovi</td>
+<td>hómini</td>
+<td>córpori</td>
+<td>urbi</td>
+<td>regi</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>cive</td>
+<td>ove</td>
+<td>hómine</td>
+<td>córpore</td>
+<td>urbe</td>
+<td>rege</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>civis</td>
+<td>ovis</td>
+<td>homo</td>
+<td>corpus</td>
+<td>urbs</td>
+<td>rex</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>cives</td>
+<td>oves</td>
+<td>hómines</td>
+<td>córpora</td>
+<td>urbes</td>
+<td>reges</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>cívium</td>
+<td>óvium</td>
+<td>hóminum</td>
+<td>córporum</td>
+<td>úrbium</td>
+<td>regum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>cives</td>
+<td>oves</td>
+<td>hómines</td>
+<td>córpora</td>
+<td>urbes</td>
+<td>reges</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>cívibus</td>
+<td>óvibus</td>
+<td>homínibus</td>
+<td>corpóribus</td>
+<td>úrbibus</td>
+<td>régibus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>cívibus</td>
+<td>óvibus</td>
+<td>homínibus</td>
+<td>corpóribus</td>
+<td>úrbibus</td>
+<td>régibus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>cives</td>
+<td>oves</td>
+<td>hómines</td>
+<td>córpora</td>
+<td>urbes</td>
+<td>reges</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tercera-declinación-cont.">Tercera declinación (Cont.)</h3>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>nomen (3.n.)</th>
+<th>iter (3.n.Irr.)</th>
+<th>mare (3.n.)</th>
+<th>vis (3.f.Irr.)</th>
+<th>canis (3.m/f.)</th>
+<th>Iúppiter (3.m.Irr.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>nombre</em></td>
+<td><em>camino</em></td>
+<td><em>mar</em></td>
+<td><em>fuerza</em></td>
+<td><em>perro</em></td>
+<td><em>Júpiter</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>nomen</td>
+<td>iter</td>
+<td>mare</td>
+<td>vis</td>
+<td>canis</td>
+<td>Iúppiter</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>nóminis</td>
+<td>itíneris</td>
+<td>maris</td>
+<td><strong>vis</strong></td>
+<td>canis</td>
+<td><strong>Iovis</strong></td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>nomen</td>
+<td>iter</td>
+<td>mare</td>
+<td><strong>vim</strong></td>
+<td>canem</td>
+<td><strong>Iovem</strong></td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>nómini</td>
+<td>itíneri</td>
+<td>mari</td>
+<td><strong>vi</strong></td>
+<td>cani</td>
+<td><strong>Iovi</strong></td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>nómine</td>
+<td>itínere</td>
+<td>mari / mare</td>
+<td><strong>vi</strong></td>
+<td>cane</td>
+<td><strong>Iove</strong></td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>nomen</td>
+<td>iter</td>
+<td>mare</td>
+<td>vis</td>
+<td>canis</td>
+<td>Iúppiter</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>nómina</td>
+<td>itínera</td>
+<td>mária</td>
+<td><strong>vires</strong></td>
+<td>canes</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>nóminum</td>
+<td>itínerum</td>
+<td>márium</td>
+<td><strong>vírium</strong></td>
+<td>canum</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>nómina</td>
+<td>itínera</td>
+<td>mária</td>
+<td><strong>vires</strong></td>
+<td>canes</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>nomínibus</td>
+<td>itineríbus</td>
+<td>máribus</td>
+<td><strong>víribus</strong></td>
+<td>cánibus</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>nomínibus</td>
+<td>itineríbus</td>
+<td>máribus</td>
+<td><strong>víribus</strong></td>
+<td>cánibus</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>nómina</td>
+<td>itínera</td>
+<td>mária</td>
+<td><strong>vires</strong></td>
+<td>canes</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cuarta-declinación">5. Cuarta declinación</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>fructus (4.m.)</th>
+<th>manus (4.f.)</th>
+<th>domus (4.f.Irr.)</th>
+<th>genu (4.n.)</th>
+<th>exércitus (4.m.)</th>
+<th>cornu (4.n.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>fruto</em></td>
+<td><em>mano</em></td>
+<td><em>casa</em></td>
+<td><em>rodilla</em></td>
+<td><em>ejército</em></td>
+<td><em>cuerno</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>fructus</td>
+<td>manus</td>
+<td>domus</td>
+<td>genu</td>
+<td>exércitus</td>
+<td>cornu</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>fructus</td>
+<td>manus</td>
+<td>domus</td>
+<td>genus</td>
+<td>exércitus</td>
+<td>cornus</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>fructum</td>
+<td>manum</td>
+<td>domum</td>
+<td>genu</td>
+<td>exércitum</td>
+<td>cornu</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>frúctui</td>
+<td>mánui</td>
+<td>dómui</td>
+<td>génui</td>
+<td>exércitui</td>
+<td>cornu</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>fructu</td>
+<td>manu</td>
+<td><strong>domo</strong></td>
+<td>genu</td>
+<td>exércitu</td>
+<td>cornu</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>fructus</td>
+<td>manus</td>
+<td>domus</td>
+<td>genu</td>
+<td>exércitus</td>
+<td>cornu</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>fructus</td>
+<td>manus</td>
+<td>domus</td>
+<td>génua</td>
+<td>exércitus</td>
+<td>córnua</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>fructúum</td>
+<td>manúum</td>
+<td>domúum</td>
+<td>genúum</td>
+<td>exercítuum</td>
+<td>cornúum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>fructus</td>
+<td>manus</td>
+<td><strong>domos</strong></td>
+<td>génua</td>
+<td>exércitus</td>
+<td>córnua</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>frúctibus</td>
+<td>mánibus</td>
+<td>dómibus</td>
+<td>génibus</td>
+<td>exercítibus</td>
+<td>córnibus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>frúctibus</td>
+<td>mánibus</td>
+<td>dómibus</td>
+<td>génibus</td>
+<td>exercítibus</td>
+<td>córnibus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>fructus</td>
+<td>manus</td>
+<td>domus</td>
+<td>génua</td>
+<td>exércitus</td>
+<td>córnua</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cuarta-declinación-cont.">Cuarta declinación (Cont.)</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>senátus (4.m.)</th>
+<th>spíritus (4.m.)</th>
+<th>portus (4.m.)</th>
+<th>gelu (4.n.)</th>
+<th>acus (4.f.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>senado</em></td>
+<td><em>espíritu</em></td>
+<td><em>puerto</em></td>
+<td><em>hielo</em></td>
+<td><em>aguja</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>senátus</td>
+<td>spíritus</td>
+<td>portus</td>
+<td>gelu</td>
+<td>acus</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>senátus</td>
+<td>spíritus</td>
+<td>portus</td>
+<td>gelus</td>
+<td>acus</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>senátum</td>
+<td>spíritum</td>
+<td>portum</td>
+<td>gelu</td>
+<td>acum</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>senátui</td>
+<td>spíritui</td>
+<td>pórtui</td>
+<td>gelu</td>
+<td>ácui</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>senátu</td>
+<td>spíritu</td>
+<td>portu</td>
+<td>gelu</td>
+<td>acu</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>senátus</td>
+<td>spíritus</td>
+<td>portus</td>
+<td>gelu</td>
+<td>acus</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>senátus</td>
+<td>spíritus</td>
+<td>portus</td>
+<td>gélua</td>
+<td>acus</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>senatúum</td>
+<td>spiritúum</td>
+<td>portúum</td>
+<td>gelúum</td>
+<td>acúum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>senátus</td>
+<td>spíritus</td>
+<td>portus</td>
+<td>gélua</td>
+<td>acus</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>senátibus</td>
+<td>spirítibus</td>
+<td>pórtibus</td>
+<td>gélibus</td>
+<td>ácubus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>senátibus</td>
+<td>spirítibus</td>
+<td>pórtibus</td>
+<td>gélibus</td>
+<td>ácubus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>senátus</td>
+<td>spíritus</td>
+<td>portus</td>
+<td>gélua</td>
+<td>acus</td>
+</tr>
+</tbody>
+</table>
+<h2 id="quinta-declinación">6. Quinta declinación</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>res (5.f.)</th>
+<th>dies (5.m.)</th>
+<th>fides (5.f.)</th>
+<th>spes (5.f.)</th>
+<th>faciés (5.f.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>cosa</em></td>
+<td><em>día</em></td>
+<td><em>fe</em></td>
+<td><em>esperanza</em></td>
+<td><em>cara</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>res</td>
+<td>dies</td>
+<td>fides</td>
+<td>spes</td>
+<td>faciés</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>rei</td>
+<td>diéi</td>
+<td>fidéi</td>
+<td>spei</td>
+<td>faciéi</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>rem</td>
+<td>diem</td>
+<td>fidem</td>
+<td>spem</td>
+<td>fáciem</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>rei</td>
+<td>diéi</td>
+<td>fidéi</td>
+<td>spei</td>
+<td>faciéi</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>re</td>
+<td>die</td>
+<td>fide</td>
+<td>spe</td>
+<td>fácie</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>res</td>
+<td>dies</td>
+<td>fides</td>
+<td>spes</td>
+<td>faciés</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>res</td>
+<td>dies</td>
+<td>fides</td>
+<td>spes</td>
+<td>faciés</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>rerum</td>
+<td>diérum</td>
+<td>fidérum</td>
+<td>sperum</td>
+<td>faciérum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>res</td>
+<td>dies</td>
+<td>fides</td>
+<td>spes</td>
+<td>faciés</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>rebus</td>
+<td>diébus</td>
+<td>fidébus</td>
+<td>spebus</td>
+<td>faciébus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>rebus</td>
+<td>diébus</td>
+<td>fidébus</td>
+<td>spebus</td>
+<td>faciébus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>res</td>
+<td>dies</td>
+<td>fides</td>
+<td>spes</td>
+<td>faciés</td>
+</tr>
+</tbody>
+</table>
+<h3 id="quinta-declinación-cont.">Quinta declinación (Cont.)</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>méridies (5.m.)</th>
+<th>aciés (5.f.)</th>
+<th>planíties (5.f.)</th>
+<th>speciés (5.f.)</th>
+<th>progénies (5.f.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>mediodía</em></td>
+<td><em>filo / batalla</em></td>
+<td><em>llanura</em></td>
+<td><em>aspecto</em></td>
+<td><em>progenie</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>méridies</td>
+<td>aciés</td>
+<td>planíties</td>
+<td>speciés</td>
+<td>progénies</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>meridíei</td>
+<td>aciéi</td>
+<td>planitiéi</td>
+<td>speciéi</td>
+<td>progeniéi</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>merídiem</td>
+<td>áciem</td>
+<td>planítiem</td>
+<td>spéciem</td>
+<td>progéniem</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>meridíei</td>
+<td>aciéi</td>
+<td>planitiéi</td>
+<td>speciéi</td>
+<td>progeniéi</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>merídie</td>
+<td>ácie</td>
+<td>planítie</td>
+<td>spécie</td>
+<td>progénie</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>méridies</td>
+<td>aciés</td>
+<td>planíties</td>
+<td>speciés</td>
+<td>progénies</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>méridies</td>
+<td>aciés</td>
+<td>planíties</td>
+<td>speciés</td>
+<td>progénies</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>meridiérum</td>
+<td>aciérum</td>
+<td>planitiérum</td>
+<td>speciérum</td>
+<td>progeniérum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>méridies</td>
+<td>aciés</td>
+<td>planíties</td>
+<td>speciés</td>
+<td>progénies</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>meridiébus</td>
+<td>aciébus</td>
+<td>planitiébus</td>
+<td>speciébus</td>
+<td>progeniébus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>meridiébus</td>
+<td>aciébus</td>
+<td>planitiébus</td>
+<td>speciébus</td>
+<td>progeniébus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>méridies</td>
+<td>aciés</td>
+<td>planíties</td>
+<td>speciés</td>
+<td>progénies</td>
+</tr>
+</tbody>
+</table>
+<h2 id="adjetivos">7. Adjetivos</h2>
+<h3
+id="primera-clase-bonus-a-um-pulcher-pulchra-pulchrum-miser-mísera-míserum">Primera
+clase — <em>bonus, a, um</em> · <em>pulcher, pulchra, pulchrum</em> ·
+<em>miser, mísera, míserum</em></h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>bonus m.</th>
+<th>bona f.</th>
+<th>bonum n.</th>
+<th>pulcher m.</th>
+<th>pulchra f.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>bueno</em></td>
+<td><em>buena</em></td>
+<td><em>bueno</em></td>
+<td><em>bello</em></td>
+<td><em>bella</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>bonus</td>
+<td>bona</td>
+<td>bonum</td>
+<td>pulcher</td>
+<td>pulchra</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>boni</td>
+<td>bonae</td>
+<td>boni</td>
+<td>pulchri</td>
+<td>pulchrae</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>bonum</td>
+<td>bonam</td>
+<td>bonum</td>
+<td>pulchrum</td>
+<td>pulchram</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>bono</td>
+<td>bonae</td>
+<td>bono</td>
+<td>pulchro</td>
+<td>pulchrae</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>bono</td>
+<td>bona</td>
+<td>bono</td>
+<td>pulchro</td>
+<td>pulchra</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>bone</td>
+<td>bona</td>
+<td>bonum</td>
+<td>pulcher</td>
+<td>pulchra</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>boni</td>
+<td>bonae</td>
+<td>bona</td>
+<td>pulchri</td>
+<td>pulchrae</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>bonórum</td>
+<td>bonárum</td>
+<td>bonórum</td>
+<td>pulchrórum</td>
+<td>pulchárum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>bonos</td>
+<td>bonas</td>
+<td>bona</td>
+<td>pulchros</td>
+<td>pulchras</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>bonis</td>
+<td>bonis</td>
+<td>bonis</td>
+<td>pulchris</td>
+<td>pulchris</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>bonis</td>
+<td>bonis</td>
+<td>bonis</td>
+<td>pulchris</td>
+<td>pulchris</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>boni</td>
+<td>bonae</td>
+<td>bona</td>
+<td>pulchri</td>
+<td>pulchrae</td>
+</tr>
+</tbody>
+</table>
+<h3 id="primera-clase-cont.">Primera clase (Cont.)</h3>
+<table>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>pulchrum n.</th>
+<th>miser m.</th>
+<th>mísera f.</th>
+<th>míserum n.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>bello</em></td>
+<td><em>infeliz</em></td>
+<td><em>infeliz</em></td>
+<td><em>infeliz</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>pulchrum</td>
+<td>miser</td>
+<td>mísera</td>
+<td>míserum</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>pulchri</td>
+<td>míseri</td>
+<td>míserae</td>
+<td>míseri</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>pulchrum</td>
+<td>míserum</td>
+<td>míseram</td>
+<td>míserum</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>pulchro</td>
+<td>mísero</td>
+<td>míserae</td>
+<td>mísero</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>pulchro</td>
+<td>mísero</td>
+<td>mísera</td>
+<td>mísero</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>pulchrum</td>
+<td>miser</td>
+<td>mísera</td>
+<td>míserum</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>pulchra</td>
+<td>míseri</td>
+<td>míserae</td>
+<td>mísera</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>pulchrórum</td>
+<td>miserórum</td>
+<td>miserárum</td>
+<td>miserórum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>pulchra</td>
+<td>míseros</td>
+<td>míseras</td>
+<td>mísera</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>pulchris</td>
+<td>míseris</td>
+<td>míseris</td>
+<td>míseris</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>pulchris</td>
+<td>míseris</td>
+<td>míseris</td>
+<td>míseris</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>pulchra</td>
+<td>míseri</td>
+<td>míserae</td>
+<td>mísera</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="segunda-clase-acer-acris-acre-fortis-forte-felix-felícis">Segunda
+clase — <em>acer, acris, acre</em> · <em>fortis, forte</em> · <em>felix,
+felícis</em></h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>acer m.</th>
+<th>acris f.</th>
+<th>acre n.</th>
+<th>fortis m/f</th>
+<th>forte n.</th>
+<th>felix m/f</th>
+<th>felix n.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>agudo</em></td>
+<td><em>aguda</em></td>
+<td><em>agudo</em></td>
+<td><em>valiente</em></td>
+<td><em>valiente</em></td>
+<td><em>feliz</em></td>
+<td><em>feliz</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>acer</td>
+<td>acris</td>
+<td>acre</td>
+<td>fortis</td>
+<td>forte</td>
+<td>felix</td>
+<td>felix</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>acris</td>
+<td>acris</td>
+<td>acris</td>
+<td>fortis</td>
+<td>fortis</td>
+<td>felícis</td>
+<td>felícis</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>acrem</td>
+<td>acrem</td>
+<td>acre</td>
+<td>fortem</td>
+<td>forte</td>
+<td>felícem</td>
+<td>felix</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>acri</td>
+<td>acri</td>
+<td>acri</td>
+<td>forti</td>
+<td>forti</td>
+<td>felíci</td>
+<td>felíci</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>acri</td>
+<td>acri</td>
+<td>acri</td>
+<td>forti</td>
+<td>forti</td>
+<td>felíci</td>
+<td>felíci</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>acer</td>
+<td>acris</td>
+<td>acre</td>
+<td>fortis</td>
+<td>forte</td>
+<td>felix</td>
+<td>felix</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>acres</td>
+<td>acres</td>
+<td>ácria</td>
+<td>fortes</td>
+<td>fórtia</td>
+<td>felíces</td>
+<td>felícia</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>ácrium</td>
+<td>ácrium</td>
+<td>ácrium</td>
+<td>fórtium</td>
+<td>fórtium</td>
+<td>felícium</td>
+<td>felícium</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>acres</td>
+<td>acres</td>
+<td>ácria</td>
+<td>fortes</td>
+<td>fórtia</td>
+<td>felíces</td>
+<td>felícia</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>ácribus</td>
+<td>ácribus</td>
+<td>ácribus</td>
+<td>fórtibus</td>
+<td>fórtibus</td>
+<td>felícibus</td>
+<td>felícibus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>ácribus</td>
+<td>ácribus</td>
+<td>ácribus</td>
+<td>fórtibus</td>
+<td>fórtibus</td>
+<td>felícibus</td>
+<td>felícibus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>acres</td>
+<td>acres</td>
+<td>ácria</td>
+<td>fortes</td>
+<td>fórtia</td>
+<td>felíces</td>
+<td>felícia</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comparativo">Comparativo</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>fórtior m/f</th>
+<th>fórtius n</th>
+<th>acérior m/f</th>
+<th>acérius n</th>
+<th>felícior m/f</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>más fuerte</em></td>
+<td><em>más fuerte</em></td>
+<td><em>más agudo</em></td>
+<td><em>más agudo</em></td>
+<td><em>más feliz</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>fórtior</td>
+<td>fórtius</td>
+<td>acérior</td>
+<td>acérius</td>
+<td>felícior</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>fortióris</td>
+<td>fortióris</td>
+<td>acerióris</td>
+<td>acerióris</td>
+<td>felicióris</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>fortiórem</td>
+<td>fórtius</td>
+<td>aceriórem</td>
+<td>acérius</td>
+<td>feliciórem</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>fortióri</td>
+<td>fortióri</td>
+<td>acerióri</td>
+<td>acerióri</td>
+<td>felicióri</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>fortióri</td>
+<td>fortióri</td>
+<td>acerióri</td>
+<td>acerióri</td>
+<td>felicióri</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>fórtior</td>
+<td>fórtius</td>
+<td>acérior</td>
+<td>acérius</td>
+<td>felícior</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>fortióres</td>
+<td>fortióra</td>
+<td>acerióres</td>
+<td>acerióra</td>
+<td>felicióres</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>fortiórum</td>
+<td>fortiórum</td>
+<td>aceriórum</td>
+<td>aceriórum</td>
+<td>feliciórum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>fortióres</td>
+<td>fortióra</td>
+<td>acerióres</td>
+<td>acerióra</td>
+<td>felicióres</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>fortióribus</td>
+<td>fortióribus</td>
+<td>acerióribus</td>
+<td>acerióribus</td>
+<td>felicióribus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>fortióribus</td>
+<td>fortióribus</td>
+<td>acerióribus</td>
+<td>acerióribus</td>
+<td>felicióribus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>fortióres</td>
+<td>fortióra</td>
+<td>acerióres</td>
+<td>acerióra</td>
+<td>felicióres</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comparativo-cont.">Comparativo (Cont.)</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>felícius n</th>
+<th>púlchrior m/f</th>
+<th>púlchrius n</th>
+<th>mélior m/f</th>
+<th>mélius n</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>más feliz</em></td>
+<td><em>más bello</em></td>
+<td><em>más bello</em></td>
+<td><em>mejor</em></td>
+<td><em>mejor</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>felícius</td>
+<td>púlchrior</td>
+<td>púlchrius</td>
+<td>mélior</td>
+<td>mélius</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>felicióris</td>
+<td>pulchrióris</td>
+<td>pulchrióris</td>
+<td>melióris</td>
+<td>melióris</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>felícius</td>
+<td>pulchriórem</td>
+<td>púlchrius</td>
+<td>meliórem</td>
+<td>mélius</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>felicióri</td>
+<td>pulchrióri</td>
+<td>pulchrióri</td>
+<td>melióri</td>
+<td>melióri</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>felicióri</td>
+<td>pulchrióri</td>
+<td>pulchrióri</td>
+<td>melióri</td>
+<td>melióri</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>felícius</td>
+<td>púlchrior</td>
+<td>púlchrius</td>
+<td>mélior</td>
+<td>mélius</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>felicióra</td>
+<td>pulchrióres</td>
+<td>pulchrióra</td>
+<td>melióres</td>
+<td>melióra</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>feliciórum</td>
+<td>pulchriórum</td>
+<td>pulchriórum</td>
+<td>meliórum</td>
+<td>meliórum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>felicióra</td>
+<td>pulchrióres</td>
+<td>pulchrióra</td>
+<td>melióres</td>
+<td>melióra</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>felicióribus</td>
+<td>pulchrióribus</td>
+<td>pulchrióribus</td>
+<td>melióribus</td>
+<td>melióribus</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>felicióribus</td>
+<td>pulchrióribus</td>
+<td>pulchrióribus</td>
+<td>melióribus</td>
+<td>melióribus</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>felicióra</td>
+<td>pulchrióres</td>
+<td>pulchrióra</td>
+<td>melióres</td>
+<td>melióra</td>
+</tr>
+</tbody>
+</table>
+<h3 id="superlativo">Superlativo</h3>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>fortíssimus m.</th>
+<th>fortíssima f.</th>
+<th>fortíssimum n.</th>
+<th>acérrimus m.</th>
+<th>acérrima f.</th>
+<th>acérrimum n.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>el más fuerte</em></td>
+<td><em>la más fuerte</em></td>
+<td><em>lo más fuerte</em></td>
+<td><em>el más agudo</em></td>
+<td><em>la más aguda</em></td>
+<td><em>lo más agudo</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>fortíssimus</td>
+<td>fortíssima</td>
+<td>fortíssimum</td>
+<td>acérrimus</td>
+<td>acérrima</td>
+<td>acérrimum</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>fortíssimi</td>
+<td>fortíssimae</td>
+<td>fortíssimi</td>
+<td>acérrimi</td>
+<td>acérrimae</td>
+<td>acérrimi</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>fortíssimum</td>
+<td>fortíssimam</td>
+<td>fortíssimum</td>
+<td>acérrimum</td>
+<td>acérrimam</td>
+<td>acérrimum</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>fortíssimo</td>
+<td>fortíssimae</td>
+<td>fortíssimo</td>
+<td>acérrimo</td>
+<td>acérrimae</td>
+<td>acérrimo</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>fortíssimo</td>
+<td>fortíssima</td>
+<td>fortíssimo</td>
+<td>acérrimo</td>
+<td>acérrima</td>
+<td>acérrimo</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>fortíssime</td>
+<td>fortíssima</td>
+<td>fortíssimum</td>
+<td>acérrime</td>
+<td>acérrima</td>
+<td>acérrimum</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>fortíssimi</td>
+<td>fortíssimae</td>
+<td>fortíssima</td>
+<td>acérrimi</td>
+<td>acérrimae</td>
+<td>acérrima</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>fortissimórum</td>
+<td>fortissimárum</td>
+<td>fortissimórum</td>
+<td>acerrimórum</td>
+<td>acerrimárum</td>
+<td>acerrimórum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>fortíssimos</td>
+<td>fortíssimas</td>
+<td>fortíssima</td>
+<td>acérrimos</td>
+<td>acérrimas</td>
+<td>acérrima</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>fortíssimis</td>
+<td>fortíssimis</td>
+<td>fortíssimis</td>
+<td>acérrimis</td>
+<td>acérrimis</td>
+<td>acérrimis</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>fortíssimis</td>
+<td>fortíssimis</td>
+<td>fortíssimis</td>
+<td>acérrimis</td>
+<td>acérrimis</td>
+<td>acérrimis</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>fortíssimi</td>
+<td>fortíssimae</td>
+<td>fortíssima</td>
+<td>acérrimi</td>
+<td>acérrimae</td>
+<td>acérrima</td>
+</tr>
+</tbody>
+</table>
+<h3 id="superlativo-cont.">Superlativo (Cont.)</h3>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Guía</th>
+<th>felicíssimus m.</th>
+<th>felicíssima f.</th>
+<th>felicíssimum n.</th>
+<th>pulchérrimus m.</th>
+<th>pulchérrima f.</th>
+<th>pulchérrimum n.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td>—</td>
+<td><em>el más feliz</em></td>
+<td><em>la más feliz</em></td>
+<td><em>lo más feliz</em></td>
+<td><em>el más bello</em></td>
+<td><em>la más bella</em></td>
+<td><em>lo más bello</em></td>
+</tr>
+<tr>
+<td>Nom.sg</td>
+<td>Un/Una…</td>
+<td>felicíssimus</td>
+<td>felicíssima</td>
+<td>felicíssimum</td>
+<td>pulchérrimus</td>
+<td>pulchérrima</td>
+<td>pulchérrimum</td>
+</tr>
+<tr>
+<td>Gen.sg</td>
+<td>De…</td>
+<td>felicíssimi</td>
+<td>felicíssimae</td>
+<td>felicíssimi</td>
+<td>pulchérrimi</td>
+<td>pulchérrimae</td>
+<td>pulchérrimi</td>
+</tr>
+<tr>
+<td>Acu.sg</td>
+<td>El que…</td>
+<td>felicíssimum</td>
+<td>felicíssimam</td>
+<td>felicíssimum</td>
+<td>pulchérrimum</td>
+<td>pulchérrimam</td>
+<td>pulchérrimum</td>
+</tr>
+<tr>
+<td>Dat.sg</td>
+<td>A…</td>
+<td>felicíssimo</td>
+<td>felicíssimae</td>
+<td>felicíssimo</td>
+<td>pulchérrimo</td>
+<td>pulchérrimae</td>
+<td>pulchérrimo</td>
+</tr>
+<tr>
+<td>Abl.sg</td>
+<td>En/Con…</td>
+<td>felicíssimo</td>
+<td>felicíssima</td>
+<td>felicíssimo</td>
+<td>pulchérrimo</td>
+<td>pulchérrima</td>
+<td>pulchérrimo</td>
+</tr>
+<tr>
+<td>Voc.sg</td>
+<td>Oh…</td>
+<td>felicíssime</td>
+<td>felicíssima</td>
+<td>felicíssimum</td>
+<td>pulchérrime</td>
+<td>pulchérrima</td>
+<td>pulchérrimum</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Nom.pl</td>
+<td>Un/Una…</td>
+<td>felicíssimi</td>
+<td>felicíssimae</td>
+<td>felicíssima</td>
+<td>pulchérrimi</td>
+<td>pulchérrimae</td>
+<td>pulchérrima</td>
+</tr>
+<tr>
+<td>Gen.pl</td>
+<td>De…</td>
+<td>felicissimórum</td>
+<td>felicissimárum</td>
+<td>felicissimórum</td>
+<td>pulcherrimórum</td>
+<td>pulcherrimárum</td>
+<td>pulcherrimórum</td>
+</tr>
+<tr>
+<td>Acu.pl</td>
+<td>El que…</td>
+<td>felicíssimos</td>
+<td>felicíssimas</td>
+<td>felicíssima</td>
+<td>pulchérrimos</td>
+<td>pulchérrimas</td>
+<td>pulchérrima</td>
+</tr>
+<tr>
+<td>Dat.pl</td>
+<td>A…</td>
+<td>felicíssimis</td>
+<td>felicíssimis</td>
+<td>felicíssimis</td>
+<td>pulchérrimis</td>
+<td>pulchérrimis</td>
+<td>pulchérrimis</td>
+</tr>
+<tr>
+<td>Abl.pl</td>
+<td>En/Con…</td>
+<td>felicíssimis</td>
+<td>felicíssimis</td>
+<td>felicíssimis</td>
+<td>pulchérrimis</td>
+<td>pulchérrimis</td>
+<td>pulchérrimis</td>
+</tr>
+<tr>
+<td>Voc.pl</td>
+<td>Oh…</td>
+<td>felicíssimi</td>
+<td>felicíssimae</td>
+<td>felicíssima</td>
+<td>pulchérrimi</td>
+<td>pulchérrimae</td>
+<td>pulchérrima</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comparativos-y-superlativos-irregulares">Comparativos y
+superlativos irregulares</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Positivo</th>
+<th>Comparativo</th>
+<th>Superlativo</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bonus</td>
+<td>mélior</td>
+<td>óptimus</td>
+<td><em>bueno / mejor / el mejor</em></td>
+</tr>
+<tr>
+<td>malus</td>
+<td>peior</td>
+<td>péssimus</td>
+<td><em>malo / peor / el peor</em></td>
+</tr>
+<tr>
+<td>magnus</td>
+<td>maior</td>
+<td>máximus</td>
+<td><em>grande / mayor / el mayor</em></td>
+</tr>
+<tr>
+<td>parvus</td>
+<td>minor</td>
+<td>mínimus</td>
+<td><em>pequeño / menor / el menor</em></td>
+</tr>
+<tr>
+<td>multum</td>
+<td>plus</td>
+<td>plúrimum</td>
+<td><em>mucho / más / muchísimo</em></td>
+</tr>
+<tr>
+<td>miser</td>
+<td>misérior</td>
+<td>misérrimus</td>
+<td><em>infeliz / más infeliz / muy infeliz</em></td>
+</tr>
+<tr>
+<td>bene</td>
+<td>mélius</td>
+<td>óptime</td>
+<td><em>bien / mejor / muy bien</em></td>
+</tr>
+<tr>
+<td>male</td>
+<td>peius</td>
+<td>péssime</td>
+<td><em>mal / peor / muy mal</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="adverbios-y-enclíticos-cuentos">8. Adverbios y enclíticos
+(cuentos)</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Adverbio/Enclítico</th>
+<th>Español</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>-ne</td>
+<td>¿…? (pregunta)</td>
+<td><em>Estne crimen occídere patrem suum?</em> (<em>¿es delito matar a
+su propio padre?</em>)</td>
+</tr>
+<tr>
+<td>-que</td>
+<td>y</td>
+<td><em>statímque cogitávit</em> (<em>y al punto pensó</em> — Násica);
+<em>mater filiásque</em> (<em>la madre y las hijas</em> —
+Cinerácula)</td>
+</tr>
+<tr>
+<td>-ve</td>
+<td>o</td>
+<td><em>Myrmidónum Dolopúmve aut duri miles Ulíxi</em> (<em>de los
+mirmidones o de los dólopes o soldado del duro Ulises</em> — Eneida
+2.7)</td>
+</tr>
+<tr>
+<td>aeque</td>
+<td>igualmente</td>
+<td><em>duas fílias aeque crudéles</em> (<em>dos hijas igualmente
+crueles</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>bene</td>
+<td>bien</td>
+<td><em>tam bene aptáret</em> (<em>ajustaba tan bien</em> —
+Cinerácula)</td>
+</tr>
+<tr>
+<td>certe</td>
+<td>ciertamente</td>
+<td><em>Ovis certe pótior … est aséllo</em> (<em>la oveja ciertamente es
+preferible al asno</em> — Násica)</td>
+</tr>
+<tr>
+<td>conféstim</td>
+<td>de inmediato</td>
+<td><em>conféstim incepérunt ad convívium parári</em> (<em>de inmediato
+empezaron a prepararse para el banquete</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>cotídie</td>
+<td>cada día</td>
+<td><em>Cotídie … capíllos componébant</em> (<em>cada día se arreglaban
+el cabello</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>enim</td>
+<td>pues / en efecto</td>
+<td><em>vicíno enim canis erat</em> (<em>pues había un perro en casa del
+vecino</em> — Násica)</td>
+</tr>
+<tr>
+<td>frustra</td>
+<td>en vano</td>
+<td><em>frustra cotídie … vestes induébant</em> (<em>cada día se ponían
+vestidos en vano</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>iam</td>
+<td>ya</td>
+<td><em>Iam juxta raedam Cinerácula …</em> (<em>ya junto a la carroza,
+Cenicienta…</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>ibi</td>
+<td>allí</td>
+<td><em>ne réliqua virgo ibi habitáret</em> (<em>si no habitaba allí
+otra doncella</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>ídeo</td>
+<td>por eso</td>
+<td><em>Ídeo reddit canem Násica</em> (<em>por eso Násica devolvió el
+perro</em> — Násica)</td>
+</tr>
+<tr>
+<td>ígitur</td>
+<td>por tanto</td>
+<td><em>Vaccam ígitur reddit</em> (<em>por tanto, devolvió la vaca</em>
+— Násica)</td>
+</tr>
+<tr>
+<td>ínterea</td>
+<td>mientras tanto</td>
+<td><em>Cum ínterea Cinerácula tristis erat</em> (<em>mientras tanto
+Cenicienta estaba triste</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>ítaque</td>
+<td>así pues</td>
+<td><em>Ítaque ánserem vicíno reddit</em> (<em>así pues, devolvió el
+ganso al vecino</em> — Násica)</td>
+</tr>
+<tr>
+<td>libénter</td>
+<td>de buena gana</td>
+<td><em>ovem libénter dat</em> (<em>da la oveja de buena gana</em> —
+Násica)</td>
+</tr>
+<tr>
+<td>magis</td>
+<td>más</td>
+<td><em>magis idóneus ad villae custódiam</em> (<em>más idóneo para
+cuidar la casa</em> — Násica)</td>
+</tr>
+<tr>
+<td>máxime</td>
+<td>muy / al máximo</td>
+<td><em>Canis … erat máxime sédulus</em> (<em>el perro era muy
+diligente</em> — Násica)</td>
+</tr>
+<tr>
+<td>mox</td>
+<td>pronto</td>
+<td><em>Mox Násica … aséllum videt</em> (<em>pronto Násica ve un
+asno</em> — Násica)</td>
+</tr>
+<tr>
+<td>nam</td>
+<td>pues / porque</td>
+<td><em>Nam in próxima cena Násica gallínam edit</em> (<em>pues en la
+próxima cena Násica se comió la gallina</em> — Násica)</td>
+</tr>
+<tr>
+<td>non</td>
+<td>no</td>
+<td><em>non vestem nec cálceos hábeo</em> (<em>no tengo vestido ni
+zapatos</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>nunquam</td>
+<td>nunca</td>
+<td><em>nunquam … venustiórem aséllum vidit</em> (<em>nunca vi un asno
+más bello</em> — Násica)</td>
+</tr>
+<tr>
+<td>penítus</td>
+<td>del todo</td>
+<td><em>penítus flevit</em> (<em>lloró del todo / desconsolada</em> —
+Cinerácula)</td>
+</tr>
+<tr>
+<td>póstea</td>
+<td>después</td>
+<td><em>Póstea in vicíni prato vidit … ovem</em> (<em>después vio una
+oveja en el prado del vecino</em> — Násica)</td>
+</tr>
+<tr>
+<td>praesértim</td>
+<td>especialmente</td>
+<td><em>praesértim eas invitávit</em> (<em>las invitó especialmente</em>
+— Cinerácula)</td>
+</tr>
+<tr>
+<td>praetérea</td>
+<td>además</td>
+<td><em>Puélla praetérea álterum cálceum osténdit</em> (<em>además la
+niña mostró el otro zapato</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>quaprópter</td>
+<td>por lo cual</td>
+<td><em>quaprópter Cinerácula appellabátur</em> (<em>por lo cual era
+llamada Cenicienta</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>quidem</td>
+<td>en verdad</td>
+<td><em>minor quidem quam ovis</em> (<em>menor, en verdad, que la
+oveja</em> — Násica)</td>
+</tr>
+<tr>
+<td>sed</td>
+<td>pero</td>
+<td><em>Sed Násica vidit … vaccam</em> (<em>pero Násica vio una
+vaca</em> — Násica)</td>
+</tr>
+<tr>
+<td>sic</td>
+<td>así</td>
+<td><em>Sic egentíssimus factus est</em> (<em>así se hizo muy pobre</em>
+— Násica)</td>
+</tr>
+<tr>
+<td>sicut</td>
+<td>como</td>
+<td><em>caerúlea sicut coelo</em> (<em>azul como el cielo</em> —
+Cinerácula)</td>
+</tr>
+<tr>
+<td>statim</td>
+<td>al punto / enseguida</td>
+<td><em>Statim régiam … decéssit</em> (<em>enseguida salió del
+palacio</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>súbito</td>
+<td>de repente</td>
+<td><em>Súbito cubículum collustrátum est</em> (<em>de repente la
+habitación se iluminó</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>tantum</td>
+<td>solo</td>
+<td><em>unum tantum vestem … habébat</em> (<em>solo tenía un
+vestido</em> — Cinerácula)</td>
+</tr>
+<tr>
+<td>tantúmmodo</td>
+<td>solamente</td>
+<td><em>tantúmmodo ancíllam</em> (<em>solamente a la criada</em> —
+Cinerácula)</td>
+</tr>
+<tr>
+<td>tum</td>
+<td>entonces</td>
+<td><em>Tum fata Cineráculam popóscit …</em> (<em>entonces el hada pidió
+a Cenicienta…</em> — Cinerácula)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="verbos-esquema-y-listas">9. Verbos — esquema y listas</h2>
+<h3 id="tiempos-abreviaturas">Tiempos (abreviaturas)</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Abrev.</th>
+<th>Tiempo</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presente</td>
+<td>Pres.actv.</td>
+<td>Presente activo</td>
+<td><em>Agrícola aprum cultro vúlnerat</em> (<em>el agricultor hiere al
+jabalí con un cuchillo</em>)</td>
+</tr>
+<tr>
+<td>Presente</td>
+<td>Pres.pasv.</td>
+<td>Presente pasivo</td>
+<td><em>Pueri … a magístro laudántur</em> (<em>los niños son alabados
+por el maestro</em>)</td>
+</tr>
+<tr>
+<td>Presente</td>
+<td>Pres.</td>
+<td>Presente</td>
+<td><em>Gállia est omnis divísa</em> (<em>la Galia está toda
+dividida</em>)</td>
+</tr>
+<tr>
+<td>Pasado</td>
+<td>Pas.imp.actv.</td>
+<td>Pasado imperfecto activo</td>
+<td><em>Pulchra puélla … habitábat</em> (<em>Cinerácula, una bella niña,
+vivía…</em>)</td>
+</tr>
+<tr>
+<td>Pasado</td>
+<td>Pas.imp.pasv.</td>
+<td>Pasado imperfecto pasivo</td>
+<td><em>Cinerácula appellabátur</em> (<em>era llamada
+Cinerácula</em>)</td>
+</tr>
+<tr>
+<td>Pasado</td>
+<td>Pas.imp.</td>
+<td>Pasado imperfecto</td>
+<td><em>vicíno canis erat</em> (<em>había un perro en casa del
+vecino</em> — Násica)</td>
+</tr>
+<tr>
+<td>Pasado</td>
+<td>Pas.perf.actv.</td>
+<td>Pasado perfecto activo</td>
+<td><em>Násica vidit in vicíno agro … vaccam</em> (<em>Násica vio una
+vaca en el campo vecino</em>)</td>
+</tr>
+<tr>
+<td>Pasado</td>
+<td>Pas.perf.pasv.</td>
+<td>Pasado perfecto pasivo</td>
+<td><em>Násica … egentíssimus factus est</em> (<em>Násica se hizo muy
+pobre</em>)</td>
+</tr>
+<tr>
+<td>Pasado</td>
+<td>Pas.perf.</td>
+<td>Pasado perfecto</td>
+<td><em>Mutátio ánseris … fuit</em> (<em>el cambio del ganso fue…</em> —
+Násica)</td>
+</tr>
+<tr>
+<td>Futuro</td>
+<td>Fut.actv.</td>
+<td>Futuro simple activo</td>
+<td><em>Násica: aséllum réddam</em> (<em>Násica: devolveré el
+asno</em>)</td>
+</tr>
+<tr>
+<td>Futuro</td>
+<td>Fut.pasv.</td>
+<td>Futuro simple pasivo</td>
+<td><em>amábor</em> (<em>seré amado</em>)</td>
+</tr>
+<tr>
+<td>Futuro</td>
+<td>Fut.</td>
+<td>Futuro simple</td>
+<td><em>erit</em> (<em>será</em>)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="esquema-de-las-cuatro-conjugaciones">Esquema de las cuatro
+conjugaciones</h3>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Conj.</th>
+<th>1.ª pers.</th>
+<th>2.ª pers.</th>
+<th>Infinitivo</th>
+<th>Pas.perf.</th>
+<th>Supino</th>
+<th>Modelo</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.ª</td>
+<td>-o</td>
+<td>-as</td>
+<td>-are</td>
+<td>-avi / -i</td>
+<td>-atum / -um</td>
+<td>am-o</td>
+<td><em>amo, amas, amar, amaba, amado</em></td>
+</tr>
+<tr>
+<td>2.ª</td>
+<td>-eo</td>
+<td>-es</td>
+<td>-ēre</td>
+<td>-i</td>
+<td>-um</td>
+<td>mon-eo</td>
+<td><em>aconsejo, aconsejas, aconsejar, aconsejaba, aconsejado</em></td>
+</tr>
+<tr>
+<td>3.ª</td>
+<td>cons. + -o</td>
+<td>-is</td>
+<td>-ere</td>
+<td>-i</td>
+<td>-um</td>
+<td>reg-o</td>
+<td><em>goberno, gobernas, gobernar, gobernaba, gobernado</em></td>
+</tr>
+<tr>
+<td>4.ª</td>
+<td>-io</td>
+<td>-is</td>
+<td>-ire</td>
+<td>-i</td>
+<td>-um</td>
+<td>aud-io</td>
+<td><em>oigo, oyes, oír, oía, oído</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="ª-conjugación">1.ª conjugación</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Verbos</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>d-o, -as, -are, dedi, datum</td>
+<td><em>doy, das, dar, daba, dado</em></td>
+</tr>
+<tr>
+<td>lav-o, -as, -are, -avi, -atum</td>
+<td><em>lavo, lavas, lavar, lavaba, lavado</em></td>
+</tr>
+<tr>
+<td>pot-o, -as, -are, -avi, -atum</td>
+<td><em>bebo, bebes, beber, bebía, bebido</em></td>
+</tr>
+<tr>
+<td>sec-o, -as, -are, sécui, sectum</td>
+<td><em>corto, cortas, cortar, cortaba, cortado</em></td>
+</tr>
+<tr>
+<td>son-o, -as, -are, sónui, sónitum</td>
+<td><em>sueno, suenas, sonar, sonaba, sonado</em></td>
+</tr>
+<tr>
+<td>vet-o, -as, -are, vétui, vétitum</td>
+<td><em>prohíbo, prohíbes, prohibir, prohibía, prohibido</em></td>
+</tr>
+<tr>
+<td>am-o, -as, -are, -avi, -atum</td>
+<td><em>amo, amas, amar, amaba, amado</em></td>
+</tr>
+<tr>
+<td>laud-o, -as, -are, -avi, -atum</td>
+<td><em>alabo, alabas, alabar, alababa, alabado</em></td>
+</tr>
+<tr>
+<td>vulner-o, -as, -are, -avi, -atum</td>
+<td><em>hiero, hieres, herir, hería, herido</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="ª-conjugación-1">2.ª conjugación</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Verbos</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cav-eo, -es, -ere, cavi, cautum</td>
+<td><em>cuido, cuidas, cuidar, cuidaba, cuidado</em></td>
+</tr>
+<tr>
+<td>del-eo, -es, -ere, -evi, -etum</td>
+<td><em>borro, borras, borrar, borraba, borrado</em></td>
+</tr>
+<tr>
+<td>doc-eo, -es, -ere, dócui, doctum</td>
+<td><em>enseño, enseñas, enseñar, enseñaba, enseñado</em></td>
+</tr>
+<tr>
+<td>fl-eo, -es, -ere, -evi, -etum</td>
+<td><em>lloro, lloras, llorar, lloraba, llorado</em></td>
+</tr>
+<tr>
+<td>man-eo, -es, -ere, mansi, mansum</td>
+<td><em>permanezco, permaneces, permanecer, permanecía,
+permanecido</em></td>
+</tr>
+<tr>
+<td>rid-eo, -es, -ere, risi, risum</td>
+<td><em>río, ríes, reír, reía, reído</em></td>
+</tr>
+<tr>
+<td>mon-eo, -es, -ere, mónui, mónitum</td>
+<td><em>aconsejo, aconsejas, aconsejar, aconsejaba, aconsejado</em></td>
+</tr>
+<tr>
+<td>tim-eo, -es, -ere, tímui, —</td>
+<td><em>temo, temes, temer, temía, —</em></td>
+</tr>
+<tr>
+<td>hab-eo, -es, -ere, hábui, hábitum</td>
+<td><em>tengo, tienes, tener, tenía, tenido</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="ª-conjugación-2">3.ª conjugación</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Verbos</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>al-o, -is, -ere, álui, álitum</td>
+<td><em>alimento, alimentas, alimentar, alimentaba, alimentado</em></td>
+</tr>
+<tr>
+<td>can-o, -is, -ere, cécini, cantum</td>
+<td><em>canto, cantas, cantar, cantaba, cantado</em></td>
+</tr>
+<tr>
+<td>coqu-o, -is, -ere, coxi, coctum</td>
+<td><em>cocino, cocinas, cocinar, cocinaba, cocinado</em></td>
+</tr>
+<tr>
+<td>disc-o, -is, -ere, dídici, —</td>
+<td><em>aprendo, aprendes, aprender, aprendía, —</em></td>
+</tr>
+<tr>
+<td>fac-io, -is, -ere, feci, factum</td>
+<td><em>hago, haces, hacer, hacía, hecho</em></td>
+</tr>
+<tr>
+<td>lud-o, -is, -ere, lusi, lusum</td>
+<td><em>juego, juegas, jugar, jugaba, jugado</em></td>
+</tr>
+<tr>
+<td>leg-o, -is, -ere, legi, lectum</td>
+<td><em>leo, lees, leer, leía, leído</em></td>
+</tr>
+<tr>
+<td>viv-o, -is, -ere, vixi, victum</td>
+<td><em>vivo, vives, vivir, vivía, vivido</em></td>
+</tr>
+<tr>
+<td>laed-o, -is, -ere, laesi, laesum</td>
+<td><em>hiero, hieres, herir, hería, herido</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="ª-conjugación-3">4.ª conjugación</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Verbos</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>eo, is, ire, ivi / ii, itum</td>
+<td><em>voy, vas, ir, fui, ido</em></td>
+</tr>
+<tr>
+<td>fer-io, -is, -ire, —, —</td>
+<td><em>hiero, hieres, herir, hería, —</em></td>
+</tr>
+<tr>
+<td>red-eo, -is, -ire, rédii, réditum</td>
+<td><em>vuelvo, vuelves, volver, volvía, vuelto</em></td>
+</tr>
+<tr>
+<td>sal-io, -is, -ire, sálui, saltum</td>
+<td><em>salto, saltas, saltar, saltaba, saltado</em></td>
+</tr>
+<tr>
+<td>sent-io, -is, -ire, sénsi, sensum</td>
+<td><em>siento, sientes, sentir, sentía, sentido</em></td>
+</tr>
+<tr>
+<td>ven-io, -is, -ire, veni, ventum</td>
+<td><em>vengo, vienes, venir, venía, venido</em></td>
+</tr>
+<tr>
+<td>aud-io, -is, -ire, -ivi, -itum</td>
+<td><em>oigo, oyes, oír, oía, oído</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="un-verbo-todas-las-formas">10. Un verbo, todas las formas</h2>
+<h3 id="am-o--as--are--avi--atum-amo-amas-amar-amaba-amado">am-o, -as,
+-are, -avi, -atum — amo, amas, amar, amaba, amado</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.actv.</th>
+<th>Pas.imp.actv.</th>
+<th>Pas.perf.actv.</th>
+<th>Fut.actv.</th>
+<th>Pres.pasv.</th>
+<th>Pas.imp.pasv.</th>
+<th>Pas.perf.pasv.</th>
+<th>Fut.pasv.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>amo</em></td>
+<td><em>amaba</em></td>
+<td><em>amé</em></td>
+<td><em>amaré</em></td>
+<td><em>soy amado</em></td>
+<td><em>era amado</em></td>
+<td><em>fui amado</em></td>
+<td><em>seré amado</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>amo</td>
+<td>amábam</td>
+<td>amávi</td>
+<td>amábo</td>
+<td>amor</td>
+<td>amábar</td>
+<td>amátus fui</td>
+<td>amábor</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>amas</td>
+<td>amábas</td>
+<td>amavísti</td>
+<td>amábis</td>
+<td>amáris</td>
+<td>amabáris</td>
+<td>amátus fuísti</td>
+<td>amáberis</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>amat</td>
+<td>amábat</td>
+<td>amávit</td>
+<td>amábit</td>
+<td>amátur</td>
+<td>amabátur</td>
+<td>amátus fuit</td>
+<td>amábitur</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>amámus</td>
+<td>amabámus</td>
+<td>amávimus</td>
+<td>amábimus</td>
+<td>amámur</td>
+<td>amabámur</td>
+<td>amáti fúimus</td>
+<td>amábimur</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>amátis</td>
+<td>amabátis</td>
+<td>amavístis</td>
+<td>amábitis</td>
+<td>amámini</td>
+<td>amabámini</td>
+<td>amáti fúistis</td>
+<td>amabímini</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>amant</td>
+<td>amábant</td>
+<td>amavérunt</td>
+<td>amábunt</td>
+<td>amántur</td>
+<td>amabántur</td>
+<td>amáti fuérunt</td>
+<td>amabúntur</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="del-eo--es--ere--evi--etum-borro-borras-borrar-borraba-borrado">del-eo,
+-es, -ere, -evi, -etum — borro, borras, borrar, borraba, borrado</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.actv.</th>
+<th>Pas.imp.actv.</th>
+<th>Pas.perf.actv.</th>
+<th>Fut.actv.</th>
+<th>Pres.pasv.</th>
+<th>Pas.imp.pasv.</th>
+<th>Pas.perf.pasv.</th>
+<th>Fut.pasv.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>borro</em></td>
+<td><em>borraba</em></td>
+<td><em>borré</em></td>
+<td><em>borraré</em></td>
+<td><em>soy borrado</em></td>
+<td><em>era borrado</em></td>
+<td><em>fui borrado</em></td>
+<td><em>seré borrado</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>déleo</td>
+<td>delébam</td>
+<td>delévi</td>
+<td>delébo</td>
+<td>déleor</td>
+<td>delébar</td>
+<td>delétus fui</td>
+<td>delébor</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>deles</td>
+<td>delébas</td>
+<td>delevísti</td>
+<td>delébis</td>
+<td>déleris</td>
+<td>delebáris</td>
+<td>delétus fuísti</td>
+<td>deléberis</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>delet</td>
+<td>delébat</td>
+<td>delévit</td>
+<td>delébit</td>
+<td>delétur</td>
+<td>delebátur</td>
+<td>delétus fuit</td>
+<td>delébitur</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>delémus</td>
+<td>delebámus</td>
+<td>delévimus</td>
+<td>delébimus</td>
+<td>delémur</td>
+<td>delebámur</td>
+<td>deléti fúimus</td>
+<td>delébimur</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>delétis</td>
+<td>delebátis</td>
+<td>delevístis</td>
+<td>delébitis</td>
+<td>delémini</td>
+<td>delebámini</td>
+<td>deléti fúistis</td>
+<td>delebímini</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>délent</td>
+<td>delébant</td>
+<td>delevérunt</td>
+<td>delébunt</td>
+<td>délentur</td>
+<td>delebántur</td>
+<td>deléti fuérunt</td>
+<td>delebúntur</td>
+</tr>
+</tbody>
+</table>
+<h3 id="leg-o--is--ere-legi-lectum-leo-lees-leer-leía-leído">leg-o, -is,
+-ere, legi, lectum — leo, lees, leer, leía, leído</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.actv.</th>
+<th>Pas.imp.actv.</th>
+<th>Pas.perf.actv.</th>
+<th>Fut.actv.</th>
+<th>Pres.pasv.</th>
+<th>Pas.imp.pasv.</th>
+<th>Pas.perf.pasv.</th>
+<th>Fut.pasv.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>leo</em></td>
+<td><em>leía</em></td>
+<td><em>leí</em></td>
+<td><em>leeré</em></td>
+<td><em>soy leído</em></td>
+<td><em>era leído</em></td>
+<td><em>fui leído</em></td>
+<td><em>seré leído</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>lego</td>
+<td>legébam</td>
+<td>legi</td>
+<td>legam</td>
+<td>legor</td>
+<td>legébar</td>
+<td>lectus fui</td>
+<td>legar</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>legis</td>
+<td>legébas</td>
+<td>legísti</td>
+<td>leges</td>
+<td>légeris</td>
+<td>legebáris</td>
+<td>lectus fuísti</td>
+<td>légeris</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>legit</td>
+<td>legébat</td>
+<td>legit</td>
+<td>leget</td>
+<td>legitur</td>
+<td>legebátur</td>
+<td>lectus fuit</td>
+<td>legétur</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>legimus</td>
+<td>legebámus</td>
+<td>legimus</td>
+<td>legémus</td>
+<td>legimur</td>
+<td>legebámur</td>
+<td>lecti fúimus</td>
+<td>legémur</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>legitis</td>
+<td>legebátis</td>
+<td>legístis</td>
+<td>legétis</td>
+<td>legímini</td>
+<td>legebámini</td>
+<td>lecti fúistis</td>
+<td>legémini</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>legunt</td>
+<td>legébant</td>
+<td>legérunt</td>
+<td>legent</td>
+<td>legúntur</td>
+<td>legebántur</td>
+<td>lecti fuérunt</td>
+<td>legéntur</td>
+</tr>
+</tbody>
+</table>
+<h3 id="aud-io--is--ire--ivi--itum-oigo-oyes-oír-oía-oído">aud-io, -is,
+-ire, -ivi, -itum — oigo, oyes, oír, oía, oído</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.actv.</th>
+<th>Pas.imp.actv.</th>
+<th>Pas.perf.actv.</th>
+<th>Fut.actv.</th>
+<th>Pres.pasv.</th>
+<th>Pas.imp.pasv.</th>
+<th>Pas.perf.pasv.</th>
+<th>Fut.pasv.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>oigo</em></td>
+<td><em>oía</em></td>
+<td><em>oí</em></td>
+<td><em>oiré</em></td>
+<td><em>soy oído</em></td>
+<td><em>era oído</em></td>
+<td><em>fui oído</em></td>
+<td><em>seré oído</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>áudio</td>
+<td>audiébam</td>
+<td>audívi</td>
+<td>áudiam</td>
+<td>áudior</td>
+<td>audiébar</td>
+<td>audítus fui</td>
+<td>áudiar</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>audis</td>
+<td>audiébas</td>
+<td>audivísti</td>
+<td>áudies</td>
+<td>audíris</td>
+<td>audiebáris</td>
+<td>audítus fuísti</td>
+<td>audiéris</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>audit</td>
+<td>audiébat</td>
+<td>audívit</td>
+<td>áudiet</td>
+<td>audítur</td>
+<td>audiebátur</td>
+<td>audítus fuit</td>
+<td>audiétur</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>audímus</td>
+<td>audiebámus</td>
+<td>audívimus</td>
+<td>audiémus</td>
+<td>audímur</td>
+<td>audiebámur</td>
+<td>audíti fúimus</td>
+<td>audiémur</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>audítis</td>
+<td>audiebátis</td>
+<td>audivístis</td>
+<td>audiétis</td>
+<td>audímini</td>
+<td>audiebámini</td>
+<td>audíti fúistis</td>
+<td>audiémini</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>áudiunt</td>
+<td>audiébant</td>
+<td>audivérunt</td>
+<td>áudient</td>
+<td>audiúntur</td>
+<td>audiebántur</td>
+<td>audíti fuérunt</td>
+<td>audiéntur</td>
+</tr>
+</tbody>
+</table>
+<h2 id="irregulares-formas-completas">11. Irregulares — formas
+completas</h2>
+<h3 id="sum-es-fui-esse-soy-eres-fui-ser">sum, es, fui, esse — soy,
+eres, fui, ser</h3>
+<table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.</th>
+<th>Pas.imp.</th>
+<th>Pas.perf.</th>
+<th>Fut.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>soy</em></td>
+<td><em>era</em></td>
+<td><em>fui</em></td>
+<td><em>seré</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>sum</td>
+<td>eram</td>
+<td>fui</td>
+<td>ero</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>es</td>
+<td>eras</td>
+<td>fuísti</td>
+<td>eris</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>est</td>
+<td>erat</td>
+<td>fuit</td>
+<td>erit</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>sumus</td>
+<td>erámus</td>
+<td>fúimus</td>
+<td>érimus</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>estis</td>
+<td>erátis</td>
+<td>fúistis</td>
+<td>éritis</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>sunt</td>
+<td>erant</td>
+<td>fuérunt</td>
+<td>erunt</td>
+</tr>
+</tbody>
+</table>
+<h3 id="possum-potes-posse-potui-puedo-puedes-poder-pude">possum, potes,
+posse, potui — puedo, puedes, poder, pude</h3>
+<table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.</th>
+<th>Pas.imp.</th>
+<th>Pas.perf.</th>
+<th>Fut.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>puedo</em></td>
+<td><em>podía</em></td>
+<td><em>pude</em></td>
+<td><em>podré</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>possum</td>
+<td>póteram</td>
+<td>potui</td>
+<td>pótero</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>potes</td>
+<td>póteras</td>
+<td>potuísti</td>
+<td>póteris</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>potest</td>
+<td>póterat</td>
+<td>potuit</td>
+<td>póterit</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>póssumus</td>
+<td>poterámus</td>
+<td>potúimus</td>
+<td>potérimus</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>potéstis</td>
+<td>poterátis</td>
+<td>potuístis</td>
+<td>potéritis</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>possunt</td>
+<td>póterant</td>
+<td>potuérunt</td>
+<td>póterunt</td>
+</tr>
+</tbody>
+</table>
+<h3 id="volo-vis-velle-volui-quiero-quieres-querer-quise">volo, vis,
+velle, volui — quiero, quieres, querer, quise</h3>
+<table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.</th>
+<th>Pas.imp.</th>
+<th>Pas.perf.</th>
+<th>Fut.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>quiero</em></td>
+<td><em>quería</em></td>
+<td><em>quise</em></td>
+<td><em>querré</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>volo</td>
+<td>volébam</td>
+<td>volui</td>
+<td>volam</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>vis</td>
+<td>volébas</td>
+<td>voluísti</td>
+<td>voles</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>vult</td>
+<td>volébat</td>
+<td>voluit</td>
+<td>volet</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>vólumus</td>
+<td>volebámus</td>
+<td>volúimus</td>
+<td>volémus</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>vultis</td>
+<td>volebátis</td>
+<td>voluístis</td>
+<td>volétis</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>volunt</td>
+<td>volébant</td>
+<td>voluérunt</td>
+<td>volent</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="nolo-non-vis-nolle-nolui-no-quiero-no-quieres-no-querer-no-quise">nolo,
+non vis, nolle, nolui — no quiero, no quieres, no querer, no quise</h3>
+<table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.</th>
+<th>Pas.imp.</th>
+<th>Pas.perf.</th>
+<th>Fut.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>no quiero</em></td>
+<td><em>no quería</em></td>
+<td><em>no quise</em></td>
+<td><em>no querré</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>nolo</td>
+<td>nolébam</td>
+<td>nolui</td>
+<td>nolam</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>non vis</td>
+<td>nolébas</td>
+<td>noluísti</td>
+<td>noles</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>non vult</td>
+<td>nolébat</td>
+<td>noluit</td>
+<td>nolet</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>nólumus</td>
+<td>nolebámus</td>
+<td>nolúimus</td>
+<td>nolémus</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>non vultis</td>
+<td>nolebátis</td>
+<td>noluístis</td>
+<td>nolétis</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>nolunt</td>
+<td>nolébant</td>
+<td>noluérunt</td>
+<td>nolent</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="malo-mavis-malle-malui-prefiero-prefieres-preferir-preferí">malo,
+mavis, malle, malui — prefiero, prefieres, preferir, preferí</h3>
+<table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.</th>
+<th>Pas.imp.</th>
+<th>Pas.perf.</th>
+<th>Fut.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>prefiero</em></td>
+<td><em>prefería</em></td>
+<td><em>preferí</em></td>
+<td><em>preferiré</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>malo</td>
+<td>malébam</td>
+<td>malui</td>
+<td>malam</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>mavis</td>
+<td>malébas</td>
+<td>maluísti</td>
+<td>males</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>mavult</td>
+<td>malébat</td>
+<td>maluit</td>
+<td>malet</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>málumus</td>
+<td>malebámus</td>
+<td>malúimus</td>
+<td>malémus</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>mavultis</td>
+<td>malebátis</td>
+<td>maluístis</td>
+<td>malétis</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>malunt</td>
+<td>malébant</td>
+<td>maluérunt</td>
+<td>malent</td>
+</tr>
+</tbody>
+</table>
+<h3 id="eo-is-ire-ivi-ii-itum-voy-vas-ir-fui-ido">eo, is, ire, ivi / ii,
+itum — voy, vas, ir, fui, ido</h3>
+<table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.</th>
+<th>Pas.imp.</th>
+<th>Pas.perf.</th>
+<th>Fut.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>voy</em></td>
+<td><em>iba</em></td>
+<td><em>fui</em></td>
+<td><em>iré</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>eo</td>
+<td>ibam</td>
+<td>ivi / ii</td>
+<td>ibo</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>is</td>
+<td>ibas</td>
+<td>ivísti / iísti</td>
+<td>ibis</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>it</td>
+<td>ibat</td>
+<td>ivit / iit</td>
+<td>ibit</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>imus</td>
+<td>ibámus</td>
+<td>ívimus / íimus</td>
+<td>íbimus</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>itis</td>
+<td>ibátis</td>
+<td>ivístis / iístis</td>
+<td>íbitis</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>eunt</td>
+<td>ibant</td>
+<td>ivérunt / iérunt</td>
+<td>ibunt</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="fero-fers-ferre-tuli-latum-llevo-llevas-llevar-llevé-llevado">fero,
+fers, ferre, tuli, latum — llevo, llevas, llevar, llevé, llevado</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.actv.</th>
+<th>Pas.imp.actv.</th>
+<th>Pas.perf.actv.</th>
+<th>Fut.actv.</th>
+<th>Pres.pasv.</th>
+<th>Pas.imp.pasv.</th>
+<th>Pas.perf.pasv.</th>
+<th>Fut.pasv.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>llevo</em></td>
+<td><em>llevaba</em></td>
+<td><em>llevé</em></td>
+<td><em>llevaré</em></td>
+<td><em>soy llevado</em></td>
+<td><em>era llevado</em></td>
+<td><em>fui llevado</em></td>
+<td><em>seré llevado</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>fero</td>
+<td>ferébam</td>
+<td>tuli</td>
+<td>feram</td>
+<td>feror</td>
+<td>ferébar</td>
+<td>latus fui</td>
+<td>ferar</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>fers</td>
+<td>ferébas</td>
+<td>tulísti</td>
+<td>feres</td>
+<td>ferris</td>
+<td>ferebáris</td>
+<td>latus fuísti</td>
+<td>fereris</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>fert</td>
+<td>ferébat</td>
+<td>tulit</td>
+<td>feret</td>
+<td>fertur</td>
+<td>ferebátur</td>
+<td>latus fuit</td>
+<td>feretur</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>férimus</td>
+<td>ferebámus</td>
+<td>túlimus</td>
+<td>ferémus</td>
+<td>férimur</td>
+<td>ferebámur</td>
+<td>lati fúimus</td>
+<td>ferémur</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>fertis</td>
+<td>ferebátis</td>
+<td>tulístis</td>
+<td>ferétis</td>
+<td>ferímini</td>
+<td>ferebámini</td>
+<td>lati fúistis</td>
+<td>ferémini</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>ferunt</td>
+<td>ferébant</td>
+<td>tulérunt</td>
+<td>ferent</td>
+<td>ferúntur</td>
+<td>ferebántur</td>
+<td>lati fuérunt</td>
+<td>feréntur</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="fio-fis-fieri-factus-sum-llego-a-ser-llegas-a-ser-llegar-a-ser-llegué-a-ser">fio,
+fis, fieri, factus sum — llego a ser, llegas a ser, llegar a ser, llegué
+a ser</h3>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Pres.</th>
+<th>Pas.imp.</th>
+<th>Pas.perf.</th>
+<th>Fut.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Espñl.</td>
+<td><em>llego a ser</em></td>
+<td><em>llegaba a ser</em></td>
+<td><em>llegué a ser</em></td>
+<td><em>llegaré a ser</em></td>
+</tr>
+<tr>
+<td>yo</td>
+<td>fio</td>
+<td>fiébam</td>
+<td>factus fui</td>
+<td>fiam</td>
+</tr>
+<tr>
+<td>tú</td>
+<td>fis</td>
+<td>fiébas</td>
+<td>factus fuísti</td>
+<td>fies</td>
+</tr>
+<tr>
+<td>él/lla</td>
+<td>fit</td>
+<td>fiébat</td>
+<td>factus fuit</td>
+<td>fiet</td>
+</tr>
+<tr>
+<td>nosotr@s</td>
+<td>fimus</td>
+<td>fiebámus</td>
+<td>facti fúimus</td>
+<td>fiémus</td>
+</tr>
+<tr>
+<td>vosotros</td>
+<td>fitis</td>
+<td>fiebátis</td>
+<td>facti fúistis</td>
+<td>fiétis</td>
+</tr>
+<tr>
+<td>ell@s</td>
+<td>fiunt</td>
+<td>fiébant</td>
+<td>facti fuérunt</td>
+<td>fient</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cuentos-bilingües">12. Cuentos bilingües</h2>
+<h3 id="de-stulto-nasica">De Stulto Nasica</h3>
+<p>Traducción por Antonio Bernal.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Latín</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Rusticus quidam nomine Násica, stultíssimus erat.</em></td>
+<td><em>Un cierto campesino llamado Nasica era muy tonto.</em></td>
+</tr>
+<tr>
+<td><em>Habebat equum óptimum et velocíssimum.</em></td>
+<td><em>Tenía un caballo muy bueno y muy veloz.</em></td>
+</tr>
+<tr>
+<td><em>Equum maióris pretii nemo inter vicínos habébat.</em></td>
+<td><em>Ninguno de los vecinos tenía un caballo de mayor
+precio.</em></td>
+</tr>
+<tr>
+<td><em>Sed Násica vidit in vicíno agro pulchérrimam vaccam statímque
+cogitávit: “talis vaccam certe lac ubérrimum dat et óptimum”.</em></td>
+<td><em>Pero Nasica vio en un campo vecino una vaca muy bella y al punto
+pensó: “esa vaca seguramente da una leche muy abundante y muy
+buena”</em></td>
+</tr>
+<tr>
+<td><em>Equum ígitur pro vacca callidióri vicíno offert et vaccam
+laetíssimus addúcit in villam.</em></td>
+<td><em>Por tanto, le ofrece al vecino, que era más astuto, el caballo a
+cambio de la vaca y, muy contento, se lleva la vaca a su casa de
+campo.</em></td>
+</tr>
+<tr>
+<td><em>Mox Násica in próximo agro aséllum videt nigérrimum.</em></td>
+<td><em>Pronto Nasica ve en el campo vecino un asno muy negro.</em></td>
+</tr>
+<tr>
+<td><em>In fronte asélli macula nitébat lacte candídior et lunae
+cornibus simíllima: “nunquam, exclamávit Násica, venustiórem aséllum
+vidit”.</em></td>
+<td><em>En la frente del asno brillaba una mancha más blanca que la
+leche y muy parecida a los cuernos de la Luna: “Nunca, exclamó Nasica,
+vi un asno más bello”</em></td>
+</tr>
+<tr>
+<td><em>Vaccam ígitur reddit et aséllum cum máximo gáudio
+addúcit.</em></td>
+<td><em>Por tanto, devolvió la vaca y se llevó el asno con mucha
+alegría.</em></td>
+</tr>
+<tr>
+<td><em>Póstea in vicíni prato vidit pinguíssimam ovem: “nunquam,
+exclámat, púlchrius vidit vellus.</em></td>
+<td><em>Después, en el campo del vecino vio una oveja muy gorda: “nunca,
+exclamó, vi un vellón tan hermoso”</em></td>
+</tr>
+<tr>
+<td><em>Lana est densíssima.</em></td>
+<td><em>La lana es muy compacta.</em></td>
+</tr>
+<tr>
+<td><em>Ovis certe pótior et mélior est aséllo: aséllum
+reddam.</em></td>
+<td><em>La oveja, ciertamente, es preferible y mejor que el asno.
+Devolveré el asno.</em></td>
+</tr>
+<tr>
+<td><em>Res facilíssima erat.</em></td>
+<td><em>La cosa era muy fácil.</em></td>
+</tr>
+<tr>
+<td><em>Vicínus providéntior quam Násica, ovem libénter dat.</em></td>
+<td><em>El vecino, más previsor que Nasica, de buena gana le da la
+oveja.</em></td>
+</tr>
+<tr>
+<td><em>Mox ovis rústico displícet: vicíno enim canis erat, minor quidem
+quam ovis sed magis idóneus ad villae custódiam.</em></td>
+<td><em>Pronto la oveja desagrada al campesino. Había en la casa del
+vecino un perro, ciertamente menor que la oveja, pero más idóneo para
+cuidar la casa.</em></td>
+</tr>
+<tr>
+<td><em>Mutátio ovis prióribus mutatiónibus nec peior, nec magis ardua
+fuit.</em></td>
+<td><em>El cambio de la oveja no fue ni más difícil ni peor que los
+anteriores.</em></td>
+</tr>
+<tr>
+<td><em>Canis custos erat máxime sédulus, sed edacíssimus.</em></td>
+<td><em>El perro era un cuidandero muy diligente, pero muy
+comilón.</em></td>
+</tr>
+<tr>
+<td><em>Ídeo reddit canem Násica et ánserem obtínet.</em></td>
+<td><em>Por eso, Nasica devolvió el perro y obtuvo un ganso.</em></td>
+</tr>
+<tr>
+<td><em>Sed ánser máxime gárrulus voce máxime canóra Nasícam
+vexábat.</em></td>
+<td><em>Pero el ganso con una voz muy estridente y muy canora molestaba
+a Nasica.</em></td>
+</tr>
+<tr>
+<td><em>Ítaque ánserem vicíno reddit et gallínam ánsere minórem sed
+pinguíorem obtínet.</em></td>
+<td><em>De manera que devolvió el ganso al vecino y obtuvo una gallina
+menor pero más gorda.</em></td>
+</tr>
+<tr>
+<td><em>Mutátio ánseris et péssima et extréma ómnium fuit.</em></td>
+<td><em>El cambio del ganso fue el más malo y el último de
+todos.</em></td>
+</tr>
+<tr>
+<td><em>Nam in próxima cena Násica gallínam edit.</em></td>
+<td><em>Porque en la próxima cena, Nasica se comió la gallina.</em></td>
+</tr>
+<tr>
+<td><em>Sic egentíssimus factus est.</em></td>
+<td><em>Así, se convirtió en más pobre.</em></td>
+</tr>
+<tr>
+<td><em>Multi hómines sunt Nasícae simíllimi.</em></td>
+<td><em>Muchos hombres son similares a Nasica.</em></td>
+</tr>
+<tr>
+<td><em>Alios ditióres reddunt et ipsi paupérrimi fiunt.</em></td>
+<td><em>Hacen más ricos a otros y ellos mismos se vuelven muy
+pobres.</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="cinerácula">Cinerácula</h3>
+<p>Escrito y traducido por Antonio Bernal.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Latín</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Pulchra puélla ómnibus mitis in remóto regno
+habitábat.</em></td>
+<td><em>Una hermosa niña, dulce con todo el mundo, habitaba en un lejano
+reino.</em></td>
+</tr>
+<tr>
+<td><em>Cum novérca crudélis et immáne vivébat quaprópter misérrima
+sentiebátur.</em></td>
+<td><em>Vivía con una madrastra cruel y despiadada por lo cual se sentía
+muy miserable.</em></td>
+</tr>
+<tr>
+<td><em>Coqua erat et tabulátum fricábat et vestes stragulósque lavábat
+et cineres camini excipiébat.</em></td>
+<td><em>Era la cocinera, fregaba los pisos, lavaba los vestidos y la
+ropa y limpiaba las cenizas de la chimenea.</em></td>
+</tr>
+<tr>
+<td><em>Opérta cinérum manébat quaprópter Cinerácula
+appellabátur.</em></td>
+<td><em>Se mantenía cubierta de ceniza por lo cual la llamaban
+Cenicienta.</em></td>
+</tr>
+<tr>
+<td><em>Novérca duas fílias aeque crudéles et immánes habébat et
+pulchrítudo et caerúleos oculos et flava coma Cineráculae
+invidébant.</em></td>
+<td><em>La madrastra tenía dos hijas igualmente crueles y despiadadas,
+que envidiaban la belleza y los ojos azules y la cabellera rubia de
+Cenicienta.</em></td>
+</tr>
+<tr>
+<td><em>Dies quídam Rex edíctum jussit vocans ad convívio omnes vírgines
+regni fílii sui uxórem eligéndi.</em></td>
+<td><em>Un día el rey difundió un edicto por el que invitaba a un
+banquete a todas las mujeres casaderas del reino, con el fin de escoger
+esposa para su hijo.</em></td>
+</tr>
+<tr>
+<td><em>Novérca et suas fílias exsultavérunt et conféstim incepérunt ad
+convívium parári.</em></td>
+<td><em>La madrastra y sus hijas estaban felices e inmediatamente
+empezaron a prepararse para el banquete.</em></td>
+</tr>
+<tr>
+<td><em>Cotídie invícem capíllos componébant et frustra cotídie
+discolóres vestes induébant.</em></td>
+<td><em>Todos los días se arreglaban mutuamente los cabellos y todos los
+días se probaban sin éxito vestidos de colores.</em></td>
+</tr>
+<tr>
+<td><em>Cum ínterea Cinerácula tristis erat quia unum tantum vestem
+opértam cinérum habébat.</em></td>
+<td><em>Mientras tanto, Cenicienta estaba triste porque no tenía sino un
+vestido cubierto de cenizas.</em></td>
+</tr>
+<tr>
+<td><em>Dies advénto exsultántes et coloratíssimae mater filiásque in
+raeda profécti sunt dum per fenéstram Cinerácula observábat.</em></td>
+<td><em>Llegado el día, la madre y las hijas, animadísimas y muy
+pintarrajeadas, salieron en una carroza, en tanto que Cenicienta las
+miraba por una ventana.</em></td>
+</tr>
+<tr>
+<td><em>Tristis in strámine póstea recúmbuit et penítus
+flevit.</em></td>
+<td><em>Muy triste, se recostó en su camastro y lloró
+desconsolada.</em></td>
+</tr>
+<tr>
+<td><em>Súbito cubículum collustrátum est et dómina refulgénte albo
+vestíto appáruit dicens: De quo lacrimas pulchra Cinerácula.</em></td>
+<td><em>De repente la estancia se iluminó y apareció una mujer con
+vestido blanco que le dijo: “¿Por qué lloras, linda
+Cenicienta?”.</em></td>
+</tr>
+<tr>
+<td><em>Territa, quis es tu, puélla quaesívit.</em></td>
+<td><em>Aterrada, la niña le preguntó: “¿Quién eres?”.</em></td>
+</tr>
+<tr>
+<td><em>Et respóndit dómina: tua fáta prónuba sum, dilectíssima puélla.
+Portándi te venio convívium regis.</em></td>
+<td><em>Y la mujer le respondió: “Soy tu Hada Madrina, querida niña, y
+vengo a llevarte al banquete del rey”.</em></td>
+</tr>
+<tr>
+<td><em>Et ait Cinerácula: non vestem nec cálceos hábeo.</em></td>
+<td><em>Cenicienta le dijo entonces: “No tengo vestido ni
+zapatos”.</em></td>
+</tr>
+<tr>
+<td><em>Fáta manum sústulit statímque Cineráculae vestítum mutátum est a
+perlúcida et quasi vento caerúlea sicut coelo ténui veste.</em></td>
+<td><em>El hada levantó la mano y al instante los harapos de Cenicienta
+se convirtieron en un tenue vestido, vaporoso como el viento y azul como
+el cielo.</em></td>
+</tr>
+<tr>
+<td><em>Tum fáta Cineráculam popóscit ad fenéstram appropinquáre,
+conféstim manum sústulit statímque cucúrbita hortis mutáta est a
+argénteam fúlgidam raedam, cunículos a equos quáttuor albos et alácres,
+mures a elegántes fámulos et feles a raedárius cum mánicas
+lorúmque.</em></td>
+<td><em>Luego el Hada le dijo a Cenicienta que se acercara a la ventana,
+entonces levantó la mano y, al instante, una calabaza del huerto se
+convirtió en una refulgente carroza plateada, los conejos se
+transformaron en cuatro caballos blancos y briosos, los ratones en
+sirvientes elegantes y el gato en un cochero de guantes y
+fusta.</em></td>
+</tr>
+<tr>
+<td><em>Iam juxta raedam Cinerácula ne cálceos habére animadvértit tum
+fáta manum sústulit et puélla calceáta est crystallínis
+cálceis.</em></td>
+<td><em>Ya al pie de la carroza, Cenicienta se dio cuenta de que no
+tenía zapatos. Entonces el hada levantó la mano y la niña quedó calzada
+con dos zapatillas de cristal.</em></td>
+</tr>
+<tr>
+<td><em>Ante proféctam fáta eam mónuit magia media nocte
+finirétur.</em></td>
+<td><em>Antes de que partiera, el hada le advirtió que la magia
+terminaría a la media noche.</em></td>
+</tr>
+<tr>
+<td><em>Cum Cinerácula scalas régiae ascéndit invitáti omnes
+conticuére.</em></td>
+<td><em>Cuando Cenicienta subió las escalas del palacio real, todos los
+invitados callaron.</em></td>
+</tr>
+<tr>
+<td><em>Quae est prínceps illa et ex quo regno venit?</em></td>
+<td><em>¿Quién es esa princesa y de qué reino viene?</em></td>
+</tr>
+<tr>
+<td><em>Tam formósa et spléndens erat ne novérca nec fílias eam
+agnovérunt.</em></td>
+<td><em>Estaba tan hermosa y esplendente, que ni siquiera la madrastra y
+sus hijas la reconocieron.</em></td>
+</tr>
+<tr>
+<td><em>Illécto heres prínceps accipiéndo eam adiit.</em></td>
+<td><em>El príncipe heredero, atraído por ella, salió a
+recibirla.</em></td>
+</tr>
+<tr>
+<td><em>Cinerácula sómnium vivébat et príncipem oblectábat.</em></td>
+<td><em>Cenicienta vivía un sueño y deleitaba al príncipe.</em></td>
+</tr>
+<tr>
+<td><em>Juxta ipsum accúmbuit et par eius fuit in saltátio
+prima.</em></td>
+<td><em>Se sentó a la mesa junto a él y fue su pareja en el baile
+inaugural.</em></td>
+</tr>
+<tr>
+<td><em>In melióre epuli campánae mediae noctis sonuérunt et Cinerácula
+admonitiónem Fátae méminit.</em></td>
+<td><em>En lo mejor del banquete sonaron las campanas de media noche y
+Cenicienta se acordó de la advertencia del hada.</em></td>
+</tr>
+<tr>
+<td><em>Statim régiam sine valedícere decéssit et cum prínceps régia
+exiit e conspéctu raeda abdíerat.</em></td>
+<td><em>Inmediatamente salió del palacio sin despedirse y cuando el
+príncipe salió también del palacio, la carroza ya se había perdido de
+vista.</em></td>
+</tr>
+<tr>
+<td><em>Tum prínceps in via crystallínum cálceum vidit et animadvértit
+Cineráculae esse.</em></td>
+<td><em>Entonces el príncipe vio un zapato de cristal en la vía y
+comprendió que era de Cenicienta.</em></td>
+</tr>
+<tr>
+<td><em>Eum perdidit citíssime exeúnte eúmque in via deséruit.</em></td>
+<td><em>Lo perdió al salir tan de prisa y lo dejó abandonado en la
+vía.</em></td>
+</tr>
+<tr>
+<td><em>Prínceps jussit arcéssere dóminam cálcei et legátos adivérunt
+omnes vírgines regni.</em></td>
+<td><em>Entonces el príncipe ordenó que le trajeran a la dueña de ese
+zapato y los delegados empezaron a visitar a todas las mujeres solteras
+del reino.</em></td>
+</tr>
+<tr>
+<td><em>Crystallínum cálceum omnes experiebántur sed nullus pes eum
+aptábat.</em></td>
+<td><em>Todas se probaban el zapato, pero no ajustaba en ningún
+pie.</em></td>
+</tr>
+<tr>
+<td><em>Cum apud novércam venérunt fíliae frustra expérti
+sunt.</em></td>
+<td><em>Cuando vinieron a casa de la madrastra, las hijas probaron
+inútilmente.</em></td>
+</tr>
+<tr>
+<td><em>Tum legátus quaesívit ne réliqua virgo ibi habitáret et ait
+novérca tantúmmodo ancíllam.</em></td>
+<td><em>Entonces el delegado preguntó si no había allí ninguna otra
+mujer soltera y la madrastra le respondió que sólo la criada.</em></td>
+</tr>
+<tr>
+<td><em>Legátus tum inquit omnes vírgines regni expertúrae cálceum et
+ancíllam mox apportáre jussit.</em></td>
+<td><em>El legado le recordó que todas las solteras debían probarse el
+zapato y ordenó que trajeran inmediatamente a la criada.</em></td>
+</tr>
+<tr>
+<td><em>Cinerácula expérta est crystallínum cálceum et tam bene aptáret
+ut omnes sciérunt eum dómina esse.</em></td>
+<td><em>Cenicienta se probó el zapato de cristal y le ajustó tan bien,
+que todos supieron que ella era su dueña.</em></td>
+</tr>
+<tr>
+<td><em>Puélla praetérea álterum cálceum osténdit ac novérca filiásque
+non póssunt addúcere Cinerácula prínceps convívii fuísset.</em></td>
+<td><em>La niña mostró entonces el otro zapato y la madrastra y sus
+hijas no podían creer que Cenicienta hubiera sido la princesa del
+banquete.</em></td>
+</tr>
+<tr>
+<td><em>De te dies noctéque cógitans ait prínceps videns
+puéllam.</em></td>
+<td><em>Cuando el príncipe vio a Cenicienta le dijo: “He pensado en ti
+día y noche”.</em></td>
+</tr>
+<tr>
+<td><em>Ambrósiam comam mulsit et longe et passionáte Cinerácula
+osculáta est.</em></td>
+<td><em>Acarició su cabellera dorada y le dio a Cenicienta un beso largo
+y apasionado.</em></td>
+</tr>
+<tr>
+<td><em>Núptiae univérso regno nuntiátae sunt et convívium duo mília
+conviviórum paráti est.</em></td>
+<td><em>La boda se anunció por todo el reino y se preparó un banquete
+para dos mil invitados.</em></td>
+</tr>
+<tr>
+<td><em>Cinerácula a novérca filiásque nolens vindicáre, praesértim eas
+invitávit.</em></td>
+<td><em>Cenicienta, que no quería vengarse de la madrastra y sus hijas,
+las invitó muy especialmente.</em></td>
+</tr>
+<tr>
+<td><em>Omnes felíces erant et Cinerácula pulchrítudo, prudéntia et
+sincéritas mirábant.</em></td>
+<td><em>Todos estaban felices y admiraban la belleza, la prudencia y la
+sinceridad de Cenicienta.</em></td>
+</tr>
+<tr>
+<td><em>Post núptiae in sumptuósa régia habitavérunt et líberi multos
+genuérunt.</em></td>
+<td><em>Después de la boda vivieron en un suntuoso palacio y tuvieron
+muchos hijos.</em></td>
+</tr>
+<tr>
+<td><em>Et felíces vivérunt et perdices edérunt.</em></td>
+<td><em>Y vivieron felices y comieron perdices.</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="lemas">Lemas</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Lema</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Adhibetóte órdinem in ómnibus rebus</em></td>
+<td><em>Mantened el orden en todas las cosas</em></td>
+</tr>
+<tr>
+<td><em>Gutta cavat lápidem non vi sed saepe cadéndo</em></td>
+<td><em>La gota horada la piedra, no por la fuerza, sino cayendo
+continuamente</em></td>
+</tr>
+<tr>
+<td><em>Aliquándo bonus dórmitat Hómerus</em></td>
+<td><em>Algunas veces se descuida el bueno de Homero</em></td>
+</tr>
+<tr>
+<td><em>Persevéra ut coepísti</em></td>
+<td><em>Persevera en lo que emprendiste</em></td>
+</tr>
+<tr>
+<td><em>Hoc fácias sive id non pote, sive pote</em></td>
+<td><em>Haz esto, sea que puedas o que no puedas</em> (Cátulo)</td>
+</tr>
+<tr>
+<td><em>Quo diútius frui emendáto ánimo possis</em></td>
+<td><em>Pon ánimo sin tacha a los que haces cada día</em></td>
+</tr>
+<tr>
+<td><em>Grávia scite feréntes minus prémere</em></td>
+<td><em>Las dificultades abruman menos a los que las llevan
+sabiamente</em> (Séneca)</td>
+</tr>
+<tr>
+<td><em>Quod isti et istae, cur non ego?</em></td>
+<td><em>Lo que pudieron hacer esos y esas, ¿por qué no yo?</em></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>
