@@ -1,5 +1,254 @@
 [
   {
+    "id": "165ba71e-aaa9-4137-8387-82c61566fcc7",
+    "timestampServer": "2026-12-09T23:09:41.146Z",
+    "ip": "2a03:2880:18ff::",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9K7u_0-RuaWV5aPMdSibNi271rz0p9W61P7U8g_1dlNohbDGQMvjc8jEUKXQ_aem_3W5hGOUFDQwcCnb5N0zBhw",
+    "referrer": "https://www.facebook.com/",
+    "userAgent": "Mozilla/5.0 (Linux; Android 12; 22095RA98C Build/SP1A.210812.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.85 Mobile Safari/537.36 [FBAN/FB4A;FBAV/589.0.0.103.55;FBBV/1128994418;FBDM/{density=2.75,width=1080,height=2202};FBLC/ru_RU;FBRV/0;FBCR/TM CELL;FBMF/Xiaomi;FBBD/Redmi;FBPN/com.facebook.katana;FBDV/22095RA98C;FBSV/12;FBOP/1;FBCA/arm64-v8a:;]",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-09T23:09:40.287Z"
+  },
+  {
+    "id": "54df045b-a04d-4b37-9660-6b94c5969127",
+    "timestampServer": "2026-12-09T22:50:27.376Z",
+    "ip": "191.95.36.132",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?form=evaluacion-curso&curso=circulo_latino",
+    "referrer": "https://drz-academy.github.io/club/",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "form": "evaluacion-curso",
+      "curso": "Círculo Latino - Ciclo 1"
+    },
+    "timestampClient": "2026-12-09T22:50:26.004Z"
+  },
+  {
+    "id": "d5c9cd0a-368c-41bd-933a-306c6203a7af",
+    "timestampServer": "2026-12-09T22:44:15.545Z",
+    "ip": "191.95.36.69",
+    "country": "CO",
+    "eventType": "club_click_evaluacion",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "curso": "Círculo Latino - Ciclo 1",
+      "href": "https://drz-academy.github.io/club/drz-forms/drz-form.html?form=evaluacion-curso&curso=circulo_latino"
+    },
+    "timestampClient": "2026-12-09T22:44:15.175Z"
+  },
+  {
+    "id": "2bdbe69c-b85b-40f1-9fe7-4ae7a9512e75",
+    "timestampServer": "2026-12-09T22:43:50.794Z",
+    "ip": "191.95.36.69",
+    "country": "CO",
+    "eventType": "club_visit",
+    "page": "/club/",
+    "url": "https://drz-academy.github.io/club/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "memberName": "Germán Ortiz Plata",
+      "memberEmail": "gorpman1@gmail.com",
+      "categoria": "BRONCE"
+    },
+    "timestampClient": "2026-12-09T22:43:49.623Z"
+  },
+  {
+    "id": "5a71b56a-961f-4a7b-a26c-c816d32bdb39",
+    "timestampServer": "2026-12-09T18:10:09.136Z",
+    "ip": "204.3.118.6",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-09T18:10:07.612Z"
+  },
+  {
+    "id": "44901607-5fcb-461d-b889-1eac06dbca76",
+    "timestampServer": "2026-12-09T17:29:50.266Z",
+    "ip": "192.204.190.53",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-09T17:29:48.696Z"
+  },
+  {
+    "id": "11d7a1c3-83e2-4665-82fc-fa9fcc3548e2",
+    "timestampServer": "2026-12-09T17:21:45.229Z",
+    "ip": "190.144.100.194",
+    "country": "CO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "https://drz-academy.github.io/club/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-09T17:21:44.052Z"
+  },
+  {
+    "id": "4df59294-b3e1-4d25-9323-ea032d130039",
+    "timestampServer": "2026-12-09T17:21:24.509Z",
+    "ip": "190.144.100.194",
+    "country": "CO",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?form=evaluacion-curso&curso=circulo_latino&token=seneca",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "form": "evaluacion-curso",
+      "curso": "circulo_latino"
+    },
+    "timestampClient": "2026-12-09T17:21:22.713Z"
+  },
+  {
+    "id": "c0a7e8da-84fa-4b52-8599-5e12547a1259",
+    "timestampServer": "2026-12-08T23:45:58.311Z",
+    "ip": "2a02:26f7:f7c2:e161:0:6000:0:6",
+    "country": "CO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-08T23:45:58.015Z"
+  },
+  {
+    "id": "25e478e0-84b2-47ab-9f0c-4dd8f76af913",
+    "timestampServer": "2026-12-08T22:52:07.868Z",
+    "ip": "40.77.167.132",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/136.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-08T22:52:06.906Z"
+  },
+  {
+    "id": "1bd4d828-7015-4338-abcd-3b0765fa64fc",
+    "timestampServer": "2026-12-08T16:08:23.199Z",
+    "ip": "206.52.192.22",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-08T16:08:20.282Z"
+  },
+  {
+    "id": "b08026d8-ed15-4c2e-ba8a-f0a1adec1f9c",
+    "timestampServer": "2026-12-08T14:59:15.005Z",
+    "ip": "194.32.226.109",
+    "country": "NL",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-08T14:59:13.334Z"
+  },
+  {
+    "id": "702e9532-e56c-444f-9aea-4f4545a73888",
+    "timestampServer": "2026-12-08T11:47:32.989Z",
+    "ip": "40.77.167.18",
+    "country": "US",
+    "eventType": "demo_page_view",
+    "page": "/demos/difraccion/",
+    "url": "https://drz-academy.github.io/demos/difraccion/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/136.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "demoId": "difraccion",
+      "demoName": "Difracción y criterio de"
+    },
+    "timestampClient": "2026-12-08T11:47:31.476Z"
+  },
+  {
+    "id": "053e8018-5562-4b99-b244-5d92ff1e443f",
+    "timestampServer": "2026-12-08T05:18:02.041Z",
+    "ip": "212.212.237.135",
+    "country": "SG",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-08T05:18:00.786Z"
+  },
+  {
+    "id": "55819cff-7c99-41b8-9210-88012fc54572",
+    "timestampServer": "2026-12-08T03:26:46.578Z",
+    "ip": "170.55.53.50",
+    "country": "US",
+    "eventType": "club_form_submit",
+    "page": "/club/drz-forms/drz-form.html",
+    "url": "https://drz-academy.github.io/club/drz-forms/drz-form.html?token=seneca&form=circulo-latino-c1-a6-traduccion",
+    "referrer": "https://classroom.google.com/",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+    "language": "es",
+    "details": {
+      "form": "circulo-latino-c1-a6-traduccion",
+      "curso": ""
+    },
+    "timestampClient": "2026-12-08T03:26:46.400Z"
+  },
+  {
     "id": "2e5fc67f-baef-4ed4-af5f-8b03a0926583",
     "timestampServer": "2026-12-08T00:49:29.926Z",
     "ip": "187.168.115.124",
