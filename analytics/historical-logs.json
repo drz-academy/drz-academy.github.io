@@ -1,5 +1,69 @@
 [
   {
+    "id": "cdc1c9fa-0b6f-4782-b311-9a3c04a12526",
+    "timestampServer": "2026-12-11T02:24:56.464Z",
+    "ip": "193.31.57.142",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-11T02:24:55.169Z"
+  },
+  {
+    "id": "13fe1e89-9670-4c25-9cd6-76a94a8e5743",
+    "timestampServer": "2026-12-10T09:05:25.071Z",
+    "ip": "177.52.209.27",
+    "country": "BR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-10T09:05:23.354Z"
+  },
+  {
+    "id": "69e2ddaa-5c75-475d-93a7-7ab9ddc674b5",
+    "timestampServer": "2026-12-10T06:18:00.111Z",
+    "ip": "87.85.193.229",
+    "country": "SG",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-10T06:17:55.102Z"
+  },
+  {
+    "id": "2f4c76a7-07f2-4d61-8e16-7e51b511f84a",
+    "timestampServer": "2026-12-10T04:39:37.094Z",
+    "ip": "136.227.169.114",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-10T04:39:35.714Z"
+  },
+  {
     "id": "165ba71e-aaa9-4137-8387-82c61566fcc7",
     "timestampServer": "2026-12-09T23:09:41.146Z",
     "ip": "2a03:2880:18ff::",
