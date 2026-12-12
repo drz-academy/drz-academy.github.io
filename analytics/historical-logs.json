@@ -1,5 +1,134 @@
 [
   {
+    "id": "b42b7e9c-702d-40c4-896f-6a75a77c7c8b",
+    "timestampServer": "2026-12-12T05:43:08.503Z",
+    "ip": "177.125.41.150",
+    "country": "BR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-12T05:43:02.713Z"
+  },
+  {
+    "id": "7fbbd129-fa17-463f-bed5-98864f8e4339",
+    "timestampServer": "2026-12-12T04:54:12.897Z",
+    "ip": "213.159.10.106",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-12T04:54:10.574Z"
+  },
+  {
+    "id": "7e8f34f6-a8dc-4709-bd34-562ceee24bfa",
+    "timestampServer": "2026-12-12T03:30:19.074Z",
+    "ip": "217.205.220.234",
+    "country": "DE",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-12T03:30:17.225Z"
+  },
+  {
+    "id": "4d48baed-8836-4843-aace-6fb806bb3c1b",
+    "timestampServer": "2026-12-11T23:21:31.056Z",
+    "ip": "31.145.233.51",
+    "country": "TR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-11T23:21:27.678Z"
+  },
+  {
+    "id": "201d6e12-3620-4ff6-91fc-b36792971c53",
+    "timestampServer": "2026-12-11T14:24:22.617Z",
+    "ip": "2803:9800:90b6:8644:2814:ec99:41ba:ae0b",
+    "country": "AR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-11T14:24:20.477Z"
+  },
+  {
+    "id": "fdb2a971-2ef5-4b12-a955-7f71535e28af",
+    "timestampServer": "2026-12-11T12:56:21.477Z",
+    "ip": "192.178.11.3",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/cambio-climatico/",
+    "url": "https://drz-academy.github.io/cursos/cambio-climatico/",
+    "referrer": "http://www.google.com/search",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)  AppleWebKit/537.36 (KHTML, like Gecko; Google Web Preview)  Chrome/158.0.8127.107 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "cambio-climatico",
+      "courseName": "Cambio Climático"
+    },
+    "timestampClient": "2026-12-11T12:56:20.549Z"
+  },
+  {
+    "id": "5eda29b3-2217-41d2-948b-5c71d9687c58",
+    "timestampServer": "2026-12-11T09:16:24.159Z",
+    "ip": "205.212.99.92",
+    "country": "HK",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-11T09:16:22.562Z"
+  },
+  {
+    "id": "7526dd75-f829-4751-83bd-59ee548a3522",
+    "timestampServer": "2026-12-11T08:38:30.337Z",
+    "ip": "136.242.122.222",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-11T08:38:26.857Z"
+  },
+  {
     "id": "cdc1c9fa-0b6f-4782-b311-9a3c04a12526",
     "timestampServer": "2026-12-11T02:24:56.464Z",
     "ip": "193.31.57.142",
