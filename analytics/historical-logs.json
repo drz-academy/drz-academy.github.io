@@ -1,5 +1,70 @@
 [
   {
+    "id": "63cbabf2-e38e-42b9-aec3-185c427d6cfa",
+    "timestampServer": "2026-12-13T00:35:03.022Z",
+    "ip": "206.69.29.218",
+    "country": "GB",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-13T00:35:01.236Z"
+  },
+  {
+    "id": "095fd4c1-2d9f-4a85-bf33-66e4d7cf9854",
+    "timestampServer": "2026-12-12T22:33:18.888Z",
+    "ip": "2800:484:e97c:5031:5f87:6ebd:ef3b:97bd",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-12T22:33:18.244Z"
+  },
+  {
+    "id": "82feb72a-b78d-4065-9942-8e1721da6c9a",
+    "timestampServer": "2026-12-12T16:13:36.737Z",
+    "ip": "136.227.174.154",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-12T16:13:34.586Z"
+  },
+  {
+    "id": "ceaa6f9f-2508-40e3-824c-3a830b018a16",
+    "timestampServer": "2026-12-12T15:15:01.367Z",
+    "ip": "162.249.164.69",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-12T15:14:58.254Z"
+  },
+  {
     "id": "b42b7e9c-702d-40c4-896f-6a75a77c7c8b",
     "timestampServer": "2026-12-12T05:43:08.503Z",
     "ip": "177.125.41.150",
