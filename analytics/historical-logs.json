@@ -1,5 +1,70 @@
 [
   {
+    "id": "d7f77e16-33e6-402c-a0ef-bb1d105ec736",
+    "timestampServer": "2026-12-16T00:01:39.317Z",
+    "ip": "181.205.169.146",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/extraterrestres/",
+    "url": "https://drz-academy.github.io/cursos/extraterrestres/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15",
+    "language": "es",
+    "details": {
+      "courseId": "extraterrestres",
+      "courseName": "Extraterrestres"
+    },
+    "timestampClient": "2026-12-16T00:01:38.238Z"
+  },
+  {
+    "id": "f15a4348-e4a0-430b-a54e-e0758ed8b6a2",
+    "timestampServer": "2026-12-15T22:12:18.399Z",
+    "ip": "166.1.239.101",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-15T22:12:15.748Z"
+  },
+  {
+    "id": "bc124a28-b171-47b2-b8ea-39601809fa87",
+    "timestampServer": "2026-12-15T17:27:25.371Z",
+    "ip": "209.43.136.156",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-15T17:27:22.612Z"
+  },
+  {
+    "id": "a18ac71f-38ed-4b29-a145-6a93458a88ab",
+    "timestampServer": "2026-12-15T12:53:55.288Z",
+    "ip": "144.225.190.57",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-15T12:53:53.382Z"
+  },
+  {
     "id": "9f769f66-fa23-4a26-a65e-a0b4310ca9cc",
     "timestampServer": "2026-12-15T06:39:35.418Z",
     "ip": "209.207.240.49",
