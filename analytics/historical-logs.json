@@ -1,5 +1,70 @@
 [
   {
+    "id": "47a0e419-08d6-433c-bc97-350c1ab1e7b1",
+    "timestampServer": "2026-12-17T16:49:09.366Z",
+    "ip": "205.212.172.171",
+    "country": "HK",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-17T16:49:07.576Z"
+  },
+  {
+    "id": "1fda46b4-3035-4fe3-8da7-54b4ae819ab5",
+    "timestampServer": "2026-12-17T15:10:02.076Z",
+    "ip": "2800:e2:287f:ef24:79ee:bb5d:b774:4b96",
+    "country": "CO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-17T15:09:59.816Z"
+  },
+  {
+    "id": "8eb81a46-14ff-4f87-bdaf-0cf7504dc4c0",
+    "timestampServer": "2026-12-17T12:03:08.091Z",
+    "ip": "181.205.169.146",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/extraterrestres/",
+    "url": "https://drz-academy.github.io/cursos/extraterrestres/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15",
+    "language": "es",
+    "details": {
+      "courseId": "extraterrestres",
+      "courseName": "Extraterrestres"
+    },
+    "timestampClient": "2026-12-17T12:03:07.383Z"
+  },
+  {
+    "id": "52c776a7-4cc4-4bb1-9612-9233a4ede59e",
+    "timestampServer": "2026-12-17T04:06:53.713Z",
+    "ip": "166.0.75.104",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-17T04:06:51.911Z"
+  },
+  {
     "id": "71acbe7e-ed48-44ad-afbf-9f26507c212a",
     "timestampServer": "2026-12-16T14:23:05.229Z",
     "ip": "144.225.229.78",
