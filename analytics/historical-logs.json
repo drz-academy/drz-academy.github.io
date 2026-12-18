@@ -1,5 +1,87 @@
 [
   {
+    "id": "d5d05fbc-2104-4932-b7eb-5d2f9df5b54e",
+    "timestampServer": "2026-12-18T11:29:36.769Z",
+    "ip": "144.31.9.168",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-18T11:29:34.908Z"
+  },
+  {
+    "id": "a09599f6-6476-4232-bb74-6e9c4c7998fe",
+    "timestampServer": "2026-12-18T10:05:55.452Z",
+    "ip": "144.225.89.39",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-18T10:05:52.987Z"
+  },
+  {
+    "id": "eb6ce673-eedf-42c6-80dd-5eade6e1ccce",
+    "timestampServer": "2026-12-18T07:43:09.077Z",
+    "ip": "40.77.167.121",
+    "country": "US",
+    "eventType": "demo_page_view",
+    "page": "/demos/campo-vision/",
+    "url": "https://drz-academy.github.io/demos/campo-vision/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/136.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "demoId": "campo-vision",
+      "demoName": "Campo de visión"
+    },
+    "timestampClient": "2026-12-18T07:43:06.450Z"
+  },
+  {
+    "id": "77b6ca2b-5aac-4ec3-b682-e3e43257eea1",
+    "timestampServer": "2026-12-18T04:59:00.235Z",
+    "ip": "166.0.144.39",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-18T04:58:58.217Z"
+  },
+  {
+    "id": "fa063bfc-c170-4c00-851c-aad28cced22e",
+    "timestampServer": "2026-12-17T20:05:57.006Z",
+    "ip": "206.135.7.166",
+    "country": "MX",
+    "eventType": "demo_page_view",
+    "page": "/demos/campo-vision/",
+    "url": "https://drz-academy.github.io/demos/campo-vision/",
+    "referrer": "https://www.bing.com/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "language": "es",
+    "details": {
+      "demoId": "campo-vision",
+      "demoName": "Campo de visión"
+    },
+    "timestampClient": "2026-12-17T20:05:56.692Z"
+  },
+  {
     "id": "47a0e419-08d6-433c-bc97-350c1ab1e7b1",
     "timestampServer": "2026-12-17T16:49:09.366Z",
     "ip": "205.212.172.171",
