@@ -1,5 +1,157 @@
 [
   {
+    "id": "52b717ce-f125-49b5-bdf0-e6b6abc17524",
+    "timestampServer": "2026-12-19T15:46:32.914Z",
+    "ip": "41.243.1.127",
+    "country": "CD",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-19T15:46:28.003Z"
+  },
+  {
+    "id": "fb01cd0a-e4a6-4f1c-a8c2-ee1a7b78fd89",
+    "timestampServer": "2026-12-19T11:07:32.554Z",
+    "ip": "207.58.114.232",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-19T11:07:30.632Z"
+  },
+  {
+    "id": "3e672310-e0de-431a-8236-37e3ca143a45",
+    "timestampServer": "2026-12-18T22:13:59.581Z",
+    "ip": "206.68.54.167",
+    "country": "GB",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-18T22:13:57.626Z"
+  },
+  {
+    "id": "73de2716-307f-4bde-91ae-6d83d17b2a10",
+    "timestampServer": "2026-12-18T22:01:12.788Z",
+    "ip": "217.205.220.35",
+    "country": "DE",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-18T22:01:11.155Z"
+  },
+  {
+    "id": "20abdf9f-3ab3-48b6-8d32-f456e85f5ab8",
+    "timestampServer": "2026-12-18T21:43:43.368Z",
+    "ip": "2a09:bac3:26c6:27af::3f4:89",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/cambio-climatico/",
+    "url": "https://drz-academy.github.io/cursos/cambio-climatico/",
+    "referrer": "https://drz-academy.github.io/",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "courseId": "cambio-climatico",
+      "courseName": "Cambio Climático"
+    },
+    "timestampClient": "2026-12-18T21:43:43.299Z"
+  },
+  {
+    "id": "73e95bb9-2195-4ffa-b099-2ccb22f73c23",
+    "timestampServer": "2026-12-18T21:43:43.201Z",
+    "ip": "2a09:bac3:26c6:27af::3f4:89",
+    "country": "CO",
+    "eventType": "course_click",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "targetId": "cambio-climatico",
+      "targetName": "Cambio Climático",
+      "href": "cursos/cambio-climatico/",
+      "label": "Cambio Climático\n            La ciencia que nadie te explicó y el futuro que ya nos alcanzó\n            Cambio Climático"
+    },
+    "timestampClient": "2026-12-18T21:43:43.049Z"
+  },
+  {
+    "id": "0faf7f5b-2d61-4193-91b3-bc2736803623",
+    "timestampServer": "2026-12-18T21:43:28.896Z",
+    "ip": "2a09:bac3:26c6:27af::3f4:89",
+    "country": "CO",
+    "eventType": "course_page_view",
+    "page": "/cursos/extraterrestres/",
+    "url": "https://drz-academy.github.io/cursos/extraterrestres/",
+    "referrer": "https://drz-academy.github.io/",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "courseId": "extraterrestres",
+      "courseName": "Extraterrestres"
+    },
+    "timestampClient": "2026-12-18T21:43:28.806Z"
+  },
+  {
+    "id": "34996660-4503-4986-9393-10b3b25b1456",
+    "timestampServer": "2026-12-18T21:43:28.777Z",
+    "ip": "2a09:bac3:26c6:27af::3f4:89",
+    "country": "CO",
+    "eventType": "course_click",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "targetId": "extraterrestres",
+      "targetName": "Extraterrestres",
+      "href": "cursos/extraterrestres/",
+      "label": "Extraterrestres\n            De los aspectos culturales al análisis científico de la existencia y contacto con civilizaci"
+    },
+    "timestampClient": "2026-12-18T21:43:28.477Z"
+  },
+  {
+    "id": "091ef0c4-8789-4fca-80c0-35f6c08e247b",
+    "timestampServer": "2026-12-18T21:43:12.199Z",
+    "ip": "2a09:bac3:26c6:27af::3f4:89",
+    "country": "CO",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-18T21:43:11.888Z"
+  },
+  {
     "id": "d5d05fbc-2104-4932-b7eb-5d2f9df5b54e",
     "timestampServer": "2026-12-18T11:29:36.769Z",
     "ip": "144.31.9.168",
