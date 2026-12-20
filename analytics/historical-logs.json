@@ -1,5 +1,37 @@
 [
   {
+    "id": "8836a457-b664-4acf-8f7c-be77572b74dc",
+    "timestampServer": "2026-12-20T10:00:25.186Z",
+    "ip": "144.225.11.98",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-20T10:00:22.903Z"
+  },
+  {
+    "id": "2ba258ed-6af1-46dc-91be-213444afa405",
+    "timestampServer": "2026-12-19T23:04:34.368Z",
+    "ip": "189.90.25.0",
+    "country": "BR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-19T23:04:27.027Z"
+  },
+  {
     "id": "52b717ce-f125-49b5-bdf0-e6b6abc17524",
     "timestampServer": "2026-12-19T15:46:32.914Z",
     "ip": "41.243.1.127",
