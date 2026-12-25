@@ -1,5 +1,21 @@
 [
   {
+    "id": "610c2868-da23-4881-97f7-2adeaa000109",
+    "timestampServer": "2026-12-25T05:38:15.927Z",
+    "ip": "173.93.72.158",
+    "country": "US",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-25T05:38:14.313Z"
+  },
+  {
     "id": "93788824-1056-41f3-8a8a-1eb361960d24",
     "timestampServer": "2026-12-24T00:16:23.155Z",
     "ip": "2a03:2880:11ff:49::",
