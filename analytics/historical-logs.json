@@ -1,5 +1,118 @@
 [
   {
+    "id": "dbd52371-4e10-40d2-96e4-504e78ce7939",
+    "timestampServer": "2026-12-27T14:38:50.875Z",
+    "ip": "47.82.8.215",
+    "country": "SG",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-27T14:38:50.509Z"
+  },
+  {
+    "id": "121d96ca-ad24-4c7e-9a25-a738d43b5ad0",
+    "timestampServer": "2026-12-27T12:10:46.808Z",
+    "ip": "2a03:2880:ff:53::",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/circulo-latino/",
+    "url": "https://drz-academy.github.io/cursos/circulo-latino/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-Zb4coebH2wEqcL1hun8Z66zONv1gttmdrL5Xj6mSFm3KB_Wb3_PPzexZG9w_aem_PGyxQlDk3eHcjfl4x0fREQ",
+    "referrer": "http://m.facebook.com",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "circulo-latino",
+      "courseName": "Círculo Latino"
+    },
+    "timestampClient": "2026-12-27T12:10:46.599Z"
+  },
+  {
+    "id": "5de38c80-77a8-4bdc-a2b3-dc84eec65642",
+    "timestampServer": "2026-12-27T12:07:17.448Z",
+    "ip": "144.225.69.71",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-27T12:07:16.263Z"
+  },
+  {
+    "id": "487d3a24-3418-4365-bc87-69eb8f2f5ab8",
+    "timestampServer": "2026-12-27T09:51:07.987Z",
+    "ip": "209.43.134.184",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-27T09:51:06.953Z"
+  },
+  {
+    "id": "38bbee2c-57b2-493e-9f82-8035cb41f319",
+    "timestampServer": "2026-12-27T09:45:23.915Z",
+    "ip": "87.85.199.74",
+    "country": "SG",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-27T09:45:22.791Z"
+  },
+  {
+    "id": "feeaa4a6-7421-4586-8a68-16f1a60f39cd",
+    "timestampServer": "2026-12-27T05:44:39.923Z",
+    "ip": "205.212.79.16",
+    "country": "HK",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-27T05:44:37.300Z"
+  },
+  {
+    "id": "d06c2729-756d-468c-81f4-11d483bb4790",
+    "timestampServer": "2026-12-27T04:16:33.133Z",
+    "ip": "206.69.125.113",
+    "country": "GB",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-27T04:16:31.720Z"
+  },
+  {
     "id": "88fbccb1-053e-4039-954b-58553e40c421",
     "timestampServer": "2026-12-26T06:07:56.376Z",
     "ip": "206.69.127.170",
