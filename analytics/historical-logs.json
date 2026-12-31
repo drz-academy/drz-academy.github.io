@@ -1,5 +1,151 @@
 [
   {
+    "id": "e07aefa6-c259-459e-99ca-778810055212",
+    "timestampServer": "2026-12-31T20:17:40.839Z",
+    "ip": "205.146.157.0",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T20:17:40.144Z"
+  },
+  {
+    "id": "9cbf594b-c84b-44e7-b093-50816cf582dc",
+    "timestampServer": "2026-12-31T18:06:20.970Z",
+    "ip": "206.69.27.131",
+    "country": "GB",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T18:06:19.963Z"
+  },
+  {
+    "id": "91c5be92-5ef8-4e5c-8548-5818a7f7d3ef",
+    "timestampServer": "2026-12-31T17:09:46.738Z",
+    "ip": "205.146.157.159",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T17:09:44.607Z"
+  },
+  {
+    "id": "a019253c-70d4-4042-b04a-0057a2eef7cc",
+    "timestampServer": "2026-12-31T11:05:07.744Z",
+    "ip": "144.225.61.172",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T11:05:05.619Z"
+  },
+  {
+    "id": "c4dba982-a761-4592-b184-fd6ec08d2d75",
+    "timestampServer": "2026-12-31T09:23:11.388Z",
+    "ip": "47.58.149.3",
+    "country": "ES",
+    "eventType": "course_page_view",
+    "page": "/cursos/python-fin-del-mundo/",
+    "url": "https://drz-academy.github.io/cursos/python-fin-del-mundo/",
+    "referrer": "https://duckduckgo.com/",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "python-fin-del-mundo",
+      "courseName": "Python para el fin del mundo"
+    },
+    "timestampClient": "2026-12-31T09:23:11.948Z"
+  },
+  {
+    "id": "68248111-6459-46a6-86e8-1b9088cfb2b2",
+    "timestampServer": "2026-12-31T07:42:06.981Z",
+    "ip": "166.88.124.43",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T07:42:03.306Z"
+  },
+  {
+    "id": "9414da2e-e6ca-4abd-a991-844c66eb900c",
+    "timestampServer": "2026-12-31T07:13:24.042Z",
+    "ip": "206.52.197.19",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T07:13:23.207Z"
+  },
+  {
+    "id": "b5aaa7e7-a8c0-4729-ad1f-edc255446333",
+    "timestampServer": "2026-12-31T06:41:20.928Z",
+    "ip": "52.167.144.23",
+    "country": "US",
+    "eventType": "course_page_view",
+    "page": "/cursos/python-fin-del-mundo/",
+    "url": "https://drz-academy.github.io/cursos/python-fin-del-mundo/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/136.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "courseId": "python-fin-del-mundo",
+      "courseName": "Python para el fin del mundo"
+    },
+    "timestampClient": "2026-12-31T06:41:18.950Z"
+  },
+  {
+    "id": "4ce487ea-d72c-4f88-b4fd-ac870f568d77",
+    "timestampServer": "2026-12-31T00:28:30.942Z",
+    "ip": "87.85.199.163",
+    "country": "SG",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T00:28:29.840Z"
+  },
+  {
     "id": "366fe70e-c092-4786-a862-33dfd0413022",
     "timestampServer": "2026-12-30T22:56:26.301Z",
     "ip": "217.205.208.102",
