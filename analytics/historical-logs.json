@@ -1,5 +1,165 @@
 [
   {
+    "id": "38601462-df5f-4b40-99ff-bb0b87146cf1",
+    "timestampServer": "2027-01-01T19:36:11.954Z",
+    "ip": "205.146.154.241",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2027-01-01T19:36:09.983Z"
+  },
+  {
+    "id": "df75632a-b821-4667-bc86-3625d199f0aa",
+    "timestampServer": "2027-01-01T16:23:06.900Z",
+    "ip": "217.205.213.116",
+    "country": "DE",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2027-01-01T16:23:05.947Z"
+  },
+  {
+    "id": "466f0892-b5ef-4e2d-b1d1-d044e88ba7d2",
+    "timestampServer": "2027-01-01T16:09:08.965Z",
+    "ip": "205.212.79.169",
+    "country": "HK",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2027-01-01T16:09:08.258Z"
+  },
+  {
+    "id": "678fd0bd-ae76-4267-95a1-c9f0d37dbb4e",
+    "timestampServer": "2027-01-01T11:12:22.094Z",
+    "ip": "144.225.61.124",
+    "country": "FR",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2027-01-01T11:12:20.644Z"
+  },
+  {
+    "id": "9e2fd504-7dee-4f61-ab6d-da51fa034842",
+    "timestampServer": "2027-01-01T07:49:08.268Z",
+    "ip": "205.212.74.94",
+    "country": "HK",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2027-01-01T07:49:07.339Z"
+  },
+  {
+    "id": "4c8d9373-039b-4940-8109-b54d4c744d9a",
+    "timestampServer": "2027-01-01T07:24:24.576Z",
+    "ip": "206.69.121.68",
+    "country": "GB",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2027-01-01T07:24:22.185Z"
+  },
+  {
+    "id": "44959227-9c58-4747-a55a-2f9869113a0d",
+    "timestampServer": "2027-01-01T01:18:37.808Z",
+    "ip": "2402:800:61ad:b00a:820d:3fff:fe47:21f2",
+    "country": "VN",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2027-01-01T01:18:37.296Z"
+  },
+  {
+    "id": "3dbe640a-206b-4db7-931b-26a4d9fd65ef",
+    "timestampServer": "2026-12-31T22:10:46.007Z",
+    "ip": "209.43.141.115",
+    "country": "JP",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T22:10:43.372Z"
+  },
+  {
+    "id": "73c4e22c-cb2a-4421-b1b7-8f95269ab926",
+    "timestampServer": "2026-12-31T21:35:44.369Z",
+    "ip": "206.68.60.34",
+    "country": "GB",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T21:35:42.888Z"
+  },
+  {
+    "id": "796a743c-a51f-4941-86b3-bce47d5e1a1a",
+    "timestampServer": "2026-12-31T20:22:38.166Z",
+    "ip": "217.205.222.86",
+    "country": "DE",
+    "eventType": "page_view",
+    "page": "/",
+    "url": "https://drz-academy.github.io/",
+    "referrer": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "language": "es",
+    "details": {
+      "pageName": "home"
+    },
+    "timestampClient": "2026-12-31T20:22:33.837Z"
+  },
+  {
     "id": "e07aefa6-c259-459e-99ca-778810055212",
     "timestampServer": "2026-12-31T20:17:40.839Z",
     "ip": "205.146.157.0",
